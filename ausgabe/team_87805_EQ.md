@@ -1,5 +1,5 @@
 # EQ (Team-ID 87805)
-Quelle: handball.net, abgerufen am 16.11.2026 15:30
+Quelle: handball.net, abgerufen am 22.11.2026 20:50
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: BIHF E-Querfeld (Phase 13753)
@@ -207,17 +207,17 @@ Alle 149 Spiele aller Mannschaften, nach Termin sortiert.
 
 ## Beste Torschützen der anderen Mannschaften der Liga
 
-- TVC ENGER: keine Daten
-- JSG HANDBALL LÖMO II: keine Daten
-- JSG Bielefeld 07: keine Daten
-- JSG Bielefeld 07 II: keine Daten
-- DJK BLAU-WEISS BIELEFELD: keine Daten
-- TuS 97 Bielefeld/Jöllenbeck II: keine Daten
-- HSG QUELLE/UMMELN: keine Daten
 - TSG ALTENHAGEN-HEEPEN II: keine Daten
+- JSG HANDBALL LÖMO II: keine Daten
+- JSG Bielefeld 07 II: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck: keine Daten
 - JSG LENZINGHAUSEN-SPENGE II: keine Daten
 - TSV OERLINGHAUSEN: keine Daten
 - VFL HERFORD II: keine Daten
-- HTSF SENNE: keine Daten
+- JSG Bielefeld 07: keine Daten
+- DJK BLAU-WEISS BIELEFELD: keine Daten
+- TuS 97 Bielefeld/Jöllenbeck II: keine Daten
+- HSG QUELLE/UMMELN: keine Daten
+- TVC ENGER: keine Daten
 - HSG EGB BIELEFELD: keine Daten
+- HTSF SENNE: keine Daten
