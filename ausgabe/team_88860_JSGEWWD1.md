@@ -1,5 +1,5 @@
 # JSGEWWD1 (Team-ID 88860)
-Quelle: handball.net, abgerufen am 22.11.2026 20:51
+Quelle: handball.net, abgerufen am 30.11.2026 17:14
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: OWL Bezirksliga GEMISCHT  D-Jugend (Phase 13940)
@@ -8,14 +8,14 @@ Liga/Runde: OWL Bezirksliga GEMISCHT  D-Jugend (Phase 13940)
 
 | Platz | Mannschaft | Spiele | S | U | N | Tore | Diff | Punkte | Form |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | TuS 97 Bielefeld/Jöllenbeck | 7 | 6 | 1 | 0 | 241:152 | 89 | 13 | WWWWW |
-| 2 | HSG HANDBALL LEMGO | 7 | 6 | 0 | 1 | 223:174 | 49 | 12 | WWWLW |
-| 3 | TSV GWD MINDEN | 7 | 5 | 0 | 2 | 235:186 | 49 | 10 | WLWWW |
-| 4 | UNION 92 HALLE | 7 | 4 | 0 | 3 | 206:183 | 23 | 8 | LWWLW |
+| 1 | HSG HANDBALL LEMGO | 8 | 7 | 0 | 1 | 255:197 | 58 | 14 | WWLWW |
+| 2 | TuS 97 Bielefeld/Jöllenbeck | 7 | 6 | 1 | 0 | 241:152 | 89 | 13 | WWWWW |
+| 3 | TSV GWD MINDEN | 8 | 6 | 0 | 2 | 266:211 | 55 | 12 | LWWWW |
+| 4 | UNION 92 HALLE | 8 | 4 | 0 | 4 | 229:215 | 14 | 8 | WWLWL |
 | 5 | JSG Steinhagen-Brockhagen | 6 | 2 | 1 | 3 | 176:174 | 2 | 5 | LWLWL |
-| 6 | JSG LIT 1912 | 6 | 2 | 0 | 4 | 172:193 | -21 | 4 | WLLWL |
-| 7 | JSG Else-Wiehen Wölfe | 7 | 1 | 0 | 6 | 176:248 | -72 | 2 | LLLLL |
-| 8 | HANDBALL BAD SALZUFLEN | 7 | 0 | 0 | 7 | 142:261 | -119 | 0 | LLLLL |
+| 6 | JSG LIT 1912 | 7 | 2 | 0 | 5 | 197:224 | -27 | 4 | LLWLL |
+| 7 | JSG Else-Wiehen Wölfe | 8 | 2 | 0 | 6 | 218:276 | -58 | 4 | LLLLW |
+| 8 | HANDBALL BAD SALZUFLEN | 8 | 0 | 0 | 8 | 170:303 | -133 | 0 | LLLLL |
 
 ## Spielplan (alle Spiele der Saison)
 
@@ -28,7 +28,7 @@ Liga/Runde: OWL Bezirksliga GEMISCHT  D-Jugend (Phase 13940)
 | 2 | Mo 12.10.2026 17:30 | HSG HANDBALL LEMGO - JSG Else-Wiehen Wölfe | Auswärts | 37:25 | beendet | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
 | 6 | Sa 07.11.2026 14:45 | JSG Else-Wiehen Wölfe - JSG LIT 1912 | Heim | 35:37 | beendet | SPH GRUNDSCHULE QUERNHEIM |
 | 7 | Sa 14.11.2026 15:30 | TSV GWD MINDEN - JSG Else-Wiehen Wölfe | Auswärts | 44:22 | beendet | SPORTHALLE MINDEN SüD |
-| 8 | So 29.11.2026 15:45 | HANDBALL BAD SALZUFLEN - JSG Else-Wiehen Wölfe | Auswärts | - | ausstehend | LOHFELD I MIT TRIBüNE |
+| 8 | So 29.11.2026 15:45 | HANDBALL BAD SALZUFLEN - JSG Else-Wiehen Wölfe | Auswärts | 28:42 | beendet | LOHFELD I MIT TRIBüNE |
 | 9 | So 06.12.2026 11:00 | JSG Else-Wiehen Wölfe - HSG HANDBALL LEMGO | Heim | - | ausstehend | SPH RöDH.-BRUCHMüHLEN |
 | 10 | So 13.12.2026 15:00 | JSG Steinhagen-Brockhagen - JSG Else-Wiehen Wölfe | Auswärts | - | ausstehend | 420 SCHULZENTRUM STEINHAGEN |
 | 11 | Sa 19.12.2026 14:45 | JSG Else-Wiehen Wölfe - UNION 92 HALLE | Heim | - | ausstehend | SPH GRUNDSCHULE QUERNHEIM |
@@ -69,10 +69,9 @@ Alle 56 Spiele aller Mannschaften, nach Termin sortiert.
 | 7 | Sa 14.11.2026 14:00 | JSG LIT 1912 - TuS 97 Bielefeld/Jöllenbeck | 28:32 | beendet | SPORTHALLE HOLZHAUSEN |
 | 7 | Sa 14.11.2026 15:30 | TSV GWD MINDEN - JSG Else-Wiehen Wölfe | 44:22 | beendet | SPORTHALLE MINDEN SüD |
 | 2 | Sa 21.11.2026 11:00 | TSV GWD MINDEN - TuS 97 Bielefeld/Jöllenbeck | 23:28 | beendet | HAUPTSCHULE DANKERSEN |
-| 8 | Sa 28.11.2026 13:00 | HSG HANDBALL LEMGO - UNION 92 HALLE | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
-| 8 | Sa 28.11.2026 15:15 | JSG Steinhagen-Brockhagen - TuS 97 Bielefeld/Jöllenbeck | - | ausstehend | 441 HöRMANN-SPORTZENTRUM |
-| 8 | Sa 28.11.2026 17:30 | TSV GWD MINDEN - JSG LIT 1912 | - | ausstehend | HAUPTSCHULE DANKERSEN |
-| 8 | So 29.11.2026 15:45 | HANDBALL BAD SALZUFLEN - JSG Else-Wiehen Wölfe | - | ausstehend | LOHFELD I MIT TRIBüNE |
+| 8 | Sa 28.11.2026 13:00 | HSG HANDBALL LEMGO - UNION 92 HALLE | 32:23 | beendet | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 8 | Sa 28.11.2026 17:30 | TSV GWD MINDEN - JSG LIT 1912 | 31:25 | beendet | HAUPTSCHULE DANKERSEN |
+| 8 | So 29.11.2026 15:45 | HANDBALL BAD SALZUFLEN - JSG Else-Wiehen Wölfe | 28:42 | beendet | LOHFELD I MIT TRIBüNE |
 | 9 | Sa 05.12.2026 15:30 | UNION 92 HALLE - JSG Steinhagen-Brockhagen | - | ausstehend | 436 SPORTHALLE MASCH HALLE II |
 | 9 | So 06.12.2026 11:00 | JSG Else-Wiehen Wölfe - HSG HANDBALL LEMGO | - | ausstehend | SPH RöDH.-BRUCHMüHLEN |
 | 9 | So 06.12.2026 13:45 | TuS 97 Bielefeld/Jöllenbeck - TSV GWD MINDEN | - | ausstehend | REALSCHULE JöLLENBECK |
@@ -98,25 +97,29 @@ Alle 56 Spiele aller Mannschaften, nach Termin sortiert.
 | 14 | So 14.02.2027 11:30 | TuS 97 Bielefeld/Jöllenbeck - JSG LIT 1912 | - | ausstehend | REALSCHULE JöLLENBECK |
 | 14 | So 14.02.2027 12:30 | UNION 92 HALLE - HANDBALL BAD SALZUFLEN | - | ausstehend | 434 SPORTHALLE MASCH HALLE I |
 | 14 | So 14.02.2027 13:45 | JSG Else-Wiehen Wölfe - TSV GWD MINDEN | - | ausstehend | SIEGFRIED-MONING-SPORTHALLE |
+| 8 | Fr 19.02.2027 18:15 | JSG Steinhagen-Brockhagen - TuS 97 Bielefeld/Jöllenbeck | - | ausstehend | 453 SPORTHALLE GRUNDSCHULE |
 
 ## Kader und Spielerstatistik (Saison)
 
 | Nr | Name | Spiele | Tore | davon 7m | 7m-Versuche | Verwarnungen | 2-Min | Disqualifikationen |
 |---|---|---|---|---|---|---|---|---|
-| 10 | Jona Falk | 8 | 31 | 11 | 11 | 1 | 0 | 0 |
-| 4 | Jesper Mylius | 10 | 30 | 0 | 0 | 0 | 1 | 0 |
-| 9 | Bruno Oebke | 11 | 25 | 5 | 6 | 2 | 2 | 0 |
-| 17 | Mats Langer | 11 | 21 | 0 | 0 | 1 | 2 | 0 |
-| 13 | Hannes Finke | 11 | 21 | 0 | 0 | 1 | 0 | 0 |
-| 5 | Fabian Meyer | 10 | 19 | 0 | 0 | 0 | 0 | 0 |
-| 7 | Jannis Homburg | 10 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 18 | Anton Priem | 11 | 7 | 0 | 0 | 0 | 1 | 0 |
-| 14 | Leo Karl Sievers | 10 | 4 | 0 | 0 | 1 | 1 | 0 |
-| 15 | Lukas Ueckermann | 11 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 21 | Melina Schömer | 9 | 3 | 0 | 0 | 0 | 2 | 0 |
+| 4 | Jesper Mylius | 10 | 40 | 0 | 0 | 1 | 1 | 0 |
+| 10 | Jona Falk | 8 | 39 | 12 | 13 | 1 | 0 | 0 |
+| 9 | Bruno Oebke | 11 | 29 | 5 | 6 | 2 | 3 | 0 |
+| 17 | Mats Langer | 11 | 26 | 0 | 0 | 1 | 2 | 0 |
+| 13 | Hannes Finke | 11 | 26 | 0 | 0 | 1 | 0 | 0 |
+| 5 | Fabian Meyer | 10 | 23 | 1 | 1 | 0 | 0 | 0 |
+| 18 | Anton Priem | 11 | 9 | 0 | 0 | 0 | 1 | 0 |
+| 7 | Jannis Homburg | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 15 | Lukas Ueckermann | 11 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 21 | Melina Schömer | 9 | 4 | 0 | 0 | 1 | 2 | 0 |
+| 14 | Leo Karl Sievers | 6 | 4 | 0 | 0 | 1 | 1 | 0 |
 | 7 | Max Rogosch | 6 | 1 | 1 | 1 | 0 | 1 | 0 |
 | 11 | Finn Obermeier | 11 | 1 | 0 | 0 | 0 | 0 | 0 |
 | 1 | Moritz Learner | 11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| - | Sinan Benjamin Bilgic | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | Lars Langer | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| - | Conrad Theiling | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Carlo Theiling | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Noah Bohnhorst | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Moritz Leimbrock | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -125,16 +128,13 @@ Alle 56 Spiele aller Mannschaften, nach Termin sortiert.
 | - | Max-Levi Tönsing | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0 | Andreas Koch | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Silas Heinrich | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 1 | Moritz Palitzsch | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - | Ben Louis Sett | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - | Johan Matheo Siebers | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Beste Torschützen der anderen Mannschaften der Liga
 
-- HANDBALL BAD SALZUFLEN: #2 Jos Meyer (38 Tore in 6 Spielen), #9 Mattis Partosch (21 Tore in 7 Spielen), #4 Paul Alexander Lienard (19 Tore in 5 Spielen), #8 Hannes Höckendorf (19 Tore in 7 Spielen), #15 Linus Partosch (15 Tore in 7 Spielen)
-- HSG HANDBALL LEMGO: #3 Maximilian Block (68 Tore in 9 Spielen), #1 Carl Philipp Fröhlich (30 Tore in 7 Spielen), #15 Erik Wolf (20 Tore in 9 Spielen), #17 Arne Siegmann (14 Tore in 9 Spielen), #12 Moritz Meier (14 Tore in 9 Spielen)
+- HANDBALL BAD SALZUFLEN: #2 Jos Meyer (45 Tore in 7 Spielen), #4 Paul Alexander Lienard (27 Tore in 6 Spielen), #9 Mattis Partosch (23 Tore in 8 Spielen), #8 Hannes Höckendorf (23 Tore in 8 Spielen), #15 Linus Partosch (22 Tore in 8 Spielen)
 - JSG Steinhagen-Brockhagen: #5 Carl-Anton Friedrich Ferdinand Ehle (41 Tore in 7 Spielen), #4 Henry Brüggemann (38 Tore in 7 Spielen), #2 Richard von Plato (26 Tore in 6 Spielen), #10 Jonte Louis Hansen (20 Tore in 7 Spielen), #8 Finn Emil Kappelt (12 Tore in 7 Spielen)
-- UNION 92 HALLE: #3 Denny Menzefricke (36 Tore in 6 Spielen), #17 Gregor Schlote (31 Tore in 7 Spielen), #15 Jakob Tobias Herbke (30 Tore in 7 Spielen), #6 Torben Kunert (23 Tore in 7 Spielen), #4 Philipp Manke (22 Tore in 7 Spielen)
-- TuS 97 Bielefeld/Jöllenbeck: #60 Frederik Peperkorn (55 Tore in 7 Spielen), #65 Liam Ortmann (32 Tore in 7 Spielen), #63 Jonte Jarn Fiedler (32 Tore in 7 Spielen), #66 Constantin Ziesche (31 Tore in 7 Spielen), #59 Lennart Sommer (24 Tore in 5 Spielen)
-- JSG LIT 1912: #4 Jesper Tom Borcherding (32 Tore in 6 Spielen), #92 Janne Finke (31 Tore in 6 Spielen), #17 Lennart Steffen (18 Tore in 6 Spielen), #93 Jonte Mülken (17 Tore in 6 Spielen), #44 Julian Sassenberg (15 Tore in 6 Spielen)
-- TSV GWD MINDEN: #18 Bennet Petereit (72 Tore in 7 Spielen), #25 Levin Krömer (53 Tore in 7 Spielen), #9 Flinn Papstein (30 Tore in 7 Spielen), #10 Finn Moritz Mik (23 Tore in 7 Spielen), #27 Theo Siekmann (23 Tore in 7 Spielen)
+- UNION 92 HALLE: #3 Denny Menzefricke (42 Tore in 7 Spielen), #17 Gregor Schlote (39 Tore in 8 Spielen), #15 Jakob Tobias Herbke (33 Tore in 8 Spielen), #4 Philipp Manke (23 Tore in 8 Spielen), #6 Torben Kunert (23 Tore in 8 Spielen)
+- TuS 97 Bielefeld/Jöllenbeck: #60 Frederik Peperkorn (55 Tore in 7 Spielen), #63 Jonte Jarn Fiedler (32 Tore in 7 Spielen), #65 Liam Ortmann (32 Tore in 7 Spielen), #66 Constantin Ziesche (31 Tore in 7 Spielen), #59 Lennart Sommer (24 Tore in 5 Spielen)
+- HSG HANDBALL LEMGO: #3 Maximilian Block (79 Tore in 14 Spielen), #1 Carl Philipp Fröhlich (30 Tore in 12 Spielen), #15 Erik Wolf (23 Tore in 14 Spielen), #11 Jesse Pit Luhmann (20 Tore in 9 Spielen), #17 Arne Siegmann (17 Tore in 14 Spielen)
+- JSG LIT 1912: #4 Jesper Tom Borcherding (39 Tore in 7 Spielen), #92 Janne Finke (32 Tore in 7 Spielen), #17 Lennart Steffen (21 Tore in 7 Spielen), #93 Jonte Mülken (19 Tore in 7 Spielen), #22 Carl Eric Obermeier (17 Tore in 5 Spielen)
+- TSV GWD MINDEN: #18 Bennet Petereit (82 Tore in 8 Spielen), #25 Levin Krömer (59 Tore in 8 Spielen), #9 Flinn Papstein (31 Tore in 8 Spielen), #27 Theo Siekmann (27 Tore in 8 Spielen), #10 Finn Moritz Mik (25 Tore in 8 Spielen)

@@ -1,5 +1,5 @@
 # Zweite (Team-ID 83554)
-Quelle: handball.net, abgerufen am 22.11.2026 20:38
+Quelle: handball.net, abgerufen am 30.11.2026 16:51
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: OWL Bezirksliga Männer (Phase 12671)
@@ -8,19 +8,19 @@ Liga/Runde: OWL Bezirksliga Männer (Phase 12671)
 
 | Platz | Mannschaft | Spiele | S | U | N | Tore | Diff | Punkte | Form |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | HSG PORTA WESTFALICA | 9 | 9 | 0 | 0 | 321:241 | 80 | 18 | WWWWW |
-| 2 | HANDBALL BAD SALZUFLEN 2 | 9 | 7 | 1 | 1 | 258:233 | 25 | 15 | DWWWL |
-| 3 | TUS MÖLLBERGEN 2 | 9 | 6 | 1 | 2 | 262:237 | 25 | 13 | LWWWD |
-| 4 | HCE BAD OEYNHAUSEN | 8 | 6 | 0 | 2 | 225:217 | 8 | 12 | LLWWW |
+| 1 | HSG PORTA WESTFALICA | 10 | 10 | 0 | 0 | 367:269 | 98 | 20 | WWWWW |
+| 2 | HANDBALL BAD SALZUFLEN 2 | 10 | 8 | 1 | 1 | 274:247 | 27 | 17 | WWWLW |
+| 3 | HCE BAD OEYNHAUSEN | 9 | 7 | 0 | 2 | 253:240 | 13 | 14 | LWWWW |
+| 4 | TUS MÖLLBERGEN 2 | 9 | 6 | 1 | 2 | 262:237 | 25 | 13 | LWWWD |
 | 5 | TSV BÖSINGFELD | 10 | 5 | 1 | 4 | 309:289 | 20 | 11 | WLWLW |
-| 6 | HSG HANDBALL LEMGO 3 | 9 | 4 | 0 | 5 | 236:210 | 26 | 8 | WLWWL |
-| 7 | HSG HÜLLHORST | 9 | 4 | 0 | 5 | 216:234 | -18 | 8 | WLLLW |
-| 8 | LIT 1912 IV | 9 | 4 | 0 | 5 | 238:265 | -27 | 8 | WLWLL |
-| 9 | TUS WESTFALIA VLOTHO-UFFELN | 9 | 4 | 0 | 5 | 245:249 | -4 | 8 | WWLLW |
-| 10 | TUSPO Meißen | 8 | 3 | 1 | 4 | 222:228 | -6 | 7 | LLLDW |
-| 11 | VFL HANDBALL MENNIGHÜFFEN II | 9 | 3 | 1 | 5 | 233:247 | -14 | 7 | LLLLD |
-| 12 | SG BÜNDE-DÜNNE II | 9 | 3 | 0 | 6 | 235:252 | -17 | 6 | WWWLL |
-| 13 | TUS HARTUM | 9 | 1 | 1 | 7 | 247:305 | -58 | 3 | LLLDW |
+| 6 | HSG HÜLLHORST | 10 | 5 | 0 | 5 | 246:260 | -14 | 10 | LLLWW |
+| 7 | VFL HANDBALL MENNIGHÜFFEN II | 10 | 4 | 1 | 5 | 266:272 | -6 | 9 | LLLDW |
+| 8 | HSG HANDBALL LEMGO 3 | 9 | 4 | 0 | 5 | 236:210 | 26 | 8 | WLWWL |
+| 9 | LIT 1912 IV | 10 | 4 | 0 | 6 | 266:311 | -45 | 8 | LWLLL |
+| 10 | TUS WESTFALIA VLOTHO-UFFELN | 10 | 4 | 0 | 6 | 268:277 | -9 | 8 | WLLWL |
+| 11 | TUSPO Meißen | 9 | 3 | 1 | 5 | 248:258 | -10 | 7 | LLDWL |
+| 12 | SG BÜNDE-DÜNNE II | 10 | 3 | 0 | 7 | 249:268 | -19 | 6 | WWLLL |
+| 13 | TUS HARTUM | 10 | 1 | 1 | 8 | 272:338 | -66 | 3 | LLDWL |
 | 14 | TG HERFORD 1 | 10 | 1 | 0 | 9 | 269:309 | -40 | 2 | LLLLL |
 
 ## Spielplan (alle Spiele der Saison)
@@ -36,7 +36,7 @@ Liga/Runde: OWL Bezirksliga Männer (Phase 12671)
 | 1 | Do 12.11.2026 20:15 | TSV BÖSINGFELD - SG BÜNDE-DÜNNE II | Auswärts | 30:23 | beendet | SCHULZENTRUM HACKEMACK |
 | 8 | Mo 16.11.2026 20:15 | SG BÜNDE-DÜNNE II - HSG HANDBALL LEMGO 3 | Heim | 23:28 | beendet | SIEGFRIED-MONING-SPORTHALLE |
 | 9 | Sa 21.11.2026 18:15 | TUS WESTFALIA VLOTHO-UFFELN - SG BÜNDE-DÜNNE II | Auswärts | 26:24 | beendet | SCHULZENTRUM VLOTHO 1 |
-| 10 | Sa 28.11.2026 16:30 | SG BÜNDE-DÜNNE II - HANDBALL BAD SALZUFLEN 2 | Heim | - | ausstehend | GYMNASIUM AM MARKT |
+| 10 | Sa 28.11.2026 16:30 | SG BÜNDE-DÜNNE II - HANDBALL BAD SALZUFLEN 2 | Heim | 14:16 | beendet | GYMNASIUM AM MARKT |
 | 11 | Sa 05.12.2026 16:30 | SG BÜNDE-DÜNNE II - HCE BAD OEYNHAUSEN | Heim | - | ausstehend | GYMNASIUM AM MARKT |
 | 12 | Sa 12.12.2026 17:00 | TUS MÖLLBERGEN 2 - SG BÜNDE-DÜNNE II | Auswärts | - | ausstehend | SPARKASSEN-ARENA |
 | 13 | Sa 19.12.2026 16:30 | SG BÜNDE-DÜNNE II - TUS HARTUM | Heim | - | ausstehend | GYMNASIUM AM MARKT |
@@ -55,10 +55,65 @@ Liga/Runde: OWL Bezirksliga Männer (Phase 12671)
 
 ## Spielplan der gesamten Liga (OWL Bezirksliga Männer)
 
-Alle 8 Spiele aller Mannschaften, nach Termin sortiert.
+Alle 179 Spiele aller Mannschaften, nach Termin sortiert.
 
 | Runde | Termin | Ansetzung | Ergebnis | Status | Halle |
 |---|---|---|---|---|---|
+| 1 | Fr 04.09.2026 18:30 | HANDBALL BAD SALZUFLEN 2 - TUS MÖLLBERGEN 2 | 31:28 | beendet | NEUES SCHULZENTRUM ASPE |
+| 1 | Sa 05.09.2026 14:30 | LIT 1912 IV - VFL HANDBALL MENNIGHÜFFEN II | 22:31 | beendet | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 1 | So 06.09.2026 12:00 | HSG HÜLLHORST - TUS WESTFALIA VLOTHO-UFFELN | 30:29 | beendet | GESAMTSCHULE HüLLHORST |
+| 1 | So 06.09.2026 15:00 | TUS HARTUM - HCE BAD OEYNHAUSEN | 28:34 | beendet | VERBUNDSCHULE HILLE |
+| 1 | So 06.09.2026 15:00 | TUSPO Meißen - TG HERFORD 1 | 32:30 | beendet | SPORTHALLE MINDEN SüD |
+| 1 | So 06.09.2026 17:30 | HSG PORTA WESTFALICA - HSG HANDBALL LEMGO 3 | 29:22 | beendet | KARL-KRüGER-HALLE |
+| 2 | Fr 11.09.2026 20:30 | TUS MÖLLBERGEN 2 - TUS HARTUM | 37:23 | beendet | SPARKASSEN-ARENA |
+| 2 | Sa 12.09.2026 16:00 | TG HERFORD 1 - HANDBALL BAD SALZUFLEN 2 | 28:31 | beendet | ERNST-BARLACH-REALSCHULE |
+| 2 | Sa 12.09.2026 17:00 | VFL HANDBALL MENNIGHÜFFEN II - TUSPO Meißen | 33:32 | beendet | N.H.MENNIGHüFFEN |
+| 2 | Sa 12.09.2026 18:00 | HSG HANDBALL LEMGO 3 - LIT 1912 IV | 33:14 | beendet | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 2 | Sa 12.09.2026 19:00 | HCE BAD OEYNHAUSEN - TSV BÖSINGFELD | 27:26 | beendet | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 2 | So 13.09.2026 14:45 | SG BÜNDE-DÜNNE II - HSG HÜLLHORST | 20:23 | beendet | GYMNASIUM AM MARKT |
+| 2 | So 13.09.2026 17:30 | HSG PORTA WESTFALICA - TUS WESTFALIA VLOTHO-UFFELN | 35:30 | beendet | KARL-KRüGER-HALLE |
+| 3 | Sa 19.09.2026 16:15 | HANDBALL BAD SALZUFLEN 2 - TUS HARTUM | 31:18 | beendet | NEUES SCHULZENTRUM ASPE |
+| 3 | Sa 19.09.2026 18:00 | TG HERFORD 1 - VFL HANDBALL MENNIGHÜFFEN II | 28:31 | beendet | ERNST-BARLACH-REALSCHULE |
+| 3 | Sa 19.09.2026 19:15 | HSG HÜLLHORST - HCE BAD OEYNHAUSEN | 22:27 | beendet | GESAMTSCHULE HüLLHORST |
+| 3 | So 20.09.2026 15:00 | LIT 1912 IV - TUS WESTFALIA VLOTHO-UFFELN | 28:22 | beendet | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 3 | So 20.09.2026 15:00 | TUSPO Meißen - HSG HANDBALL LEMGO 3 | 25:23 | beendet | SPORTHALLE MINDEN SüD |
+| 3 | So 20.09.2026 17:30 | HSG PORTA WESTFALICA - SG BÜNDE-DÜNNE II | 43:29 | beendet | KARL-KRüGER-HALLE |
+| 4 | Sa 03.10.2026 17:00 | HCE BAD OEYNHAUSEN - HSG PORTA WESTFALICA | 25:36 | beendet | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 4 | Sa 03.10.2026 17:00 | HSG HANDBALL LEMGO 3 - TG HERFORD 1 | 29:30 | beendet | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 4 | Sa 03.10.2026 18:30 | VFL HANDBALL MENNIGHÜFFEN II - HANDBALL BAD SALZUFLEN 2 | 24:26 | beendet | N.H.MENNIGHüFFEN |
+| 4 | Sa 03.10.2026 19:00 | TUS WESTFALIA VLOTHO-UFFELN - TUSPO Meißen | 24:23 | beendet | SCHULZENTRUM VLOTHO 1 |
+| 4 | So 04.10.2026 15:00 | TUS HARTUM - TSV BÖSINGFELD | 35:36 | beendet | VERBUNDSCHULE HILLE |
+| 4 | So 04.10.2026 17:00 | SG BÜNDE-DÜNNE II - LIT 1912 IV | 32:34 | beendet | GYMNASIUM AM MARKT |
+| 4 | So 04.10.2026 17:00 | TUS MÖLLBERGEN 2 - HSG HÜLLHORST | 27:21 | beendet | SPARKASSEN-ARENA |
+| 5 | Sa 10.10.2026 18:30 | HANDBALL BAD SALZUFLEN 2 - TSV BÖSINGFELD | 27:27 | beendet | NEUES SCHULZENTRUM ASPE |
+| 5 | Sa 10.10.2026 19:00 | LIT 1912 IV - HCE BAD OEYNHAUSEN | 34:30 | beendet | SPORTHALLE NETTELSTEDT |
+| 5 | Sa 10.10.2026 19:00 | VFL HANDBALL MENNIGHÜFFEN II - HSG HANDBALL LEMGO 3 | 20:27 | beendet | N.H.MENNIGHüFFEN |
+| 5 | Sa 10.10.2026 19:15 | HSG HÜLLHORST - TUS HARTUM | 29:24 | beendet | GESAMTSCHULE HüLLHORST |
+| 5 | So 11.10.2026 14:00 | TG HERFORD 1 - TUS WESTFALIA VLOTHO-UFFELN | 27:32 | beendet | ERNST-BARLACH-REALSCHULE |
+| 5 | So 11.10.2026 15:00 | TUSPO Meißen - SG BÜNDE-DÜNNE II | 25:29 | beendet | SPORTHALLE MINDEN SüD |
+| 6 | Sa 17.10.2026 16:30 | SG BÜNDE-DÜNNE II - TG HERFORD 1 | 29:20 | beendet | GYMNASIUM AM MARKT |
+| 6 | Sa 17.10.2026 17:30 | TSV BÖSINGFELD - HSG HÜLLHORST | 35:23 | beendet | SCHULZENTRUM HACKEMACK |
+| 6 | Sa 17.10.2026 18:00 | TUS WESTFALIA VLOTHO-UFFELN - VFL HANDBALL MENNIGHÜFFEN II | 32:23 | beendet | SCHULZENTRUM VLOTHO 1 |
+| 6 | Sa 17.10.2026 19:15 | HSG HANDBALL LEMGO 3 - HANDBALL BAD SALZUFLEN 2 | 22:23 | beendet | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 6 | So 18.10.2026 15:00 | TUS HARTUM - HSG PORTA WESTFALICA | 29:50 | beendet | VERBUNDSCHULE HILLE |
+| 6 | So 18.10.2026 17:00 | TUS MÖLLBERGEN 2 - LIT 1912 IV | 29:23 | beendet | SPARKASSEN-ARENA |
+| 10 | Sa 31.10.2026 17:30 | TSV BÖSINGFELD - TG HERFORD 1 | 33:24 | beendet | SCHULZENTRUM HACKEMACK |
+| 5 | Sa 31.10.2026 18:30 | HSG PORTA WESTFALICA - TUS MÖLLBERGEN 2 | 34:26 | beendet | KARL-KRüGER-HALLE |
+| 3 | Fr 06.11.2026 20:00 | TSV BÖSINGFELD - TUS MÖLLBERGEN 2 | 25:28 | beendet | SCHULZENTRUM HACKEMACK |
+| 7 | Sa 07.11.2026 16:45 | VFL HANDBALL MENNIGHÜFFEN II - SG BÜNDE-DÜNNE II | 23:26 | beendet | N.H.MENNIGHüFFEN |
+| 7 | Sa 07.11.2026 18:30 | HANDBALL BAD SALZUFLEN 2 - HSG HÜLLHORST | 28:23 | beendet | NEUES SCHULZENTRUM ASPE |
+| 7 | Sa 07.11.2026 19:00 | HSG HANDBALL LEMGO 3 - TUS WESTFALIA VLOTHO-UFFELN | 27:19 | beendet | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 7 | Sa 07.11.2026 20:00 | TG HERFORD 1 - HCE BAD OEYNHAUSEN | 28:31 | beendet | ERNST-BARLACH-REALSCHULE |
+| 7 | So 08.11.2026 15:00 | TUSPO Meißen - TUS MÖLLBERGEN 2 | 24:29 | beendet | HAUPTSCHULE DANKERSEN |
+| 7 | So 08.11.2026 16:00 | LIT 1912 IV - TUS HARTUM | 33:30 | beendet | SPORTHALLE HOLZHAUSEN |
+| 7 | So 08.11.2026 17:30 | HSG PORTA WESTFALICA - TSV BÖSINGFELD | 41:31 | beendet | KARL-KRüGER-HALLE |
+| 1 | Do 12.11.2026 20:15 | TSV BÖSINGFELD - SG BÜNDE-DÜNNE II | 30:23 | beendet | SCHULZENTRUM HACKEMACK |
+| 8 | Sa 14.11.2026 17:00 | HCE BAD OEYNHAUSEN - VFL HANDBALL MENNIGHÜFFEN II | 24:18 | beendet | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 8 | Sa 14.11.2026 17:30 | TSV BÖSINGFELD - LIT 1912 IV | 33:27 | beendet | SCHULZENTRUM HACKEMACK |
+| 8 | Sa 14.11.2026 18:00 | TUS WESTFALIA VLOTHO-UFFELN - HANDBALL BAD SALZUFLEN 2 | 31:32 | beendet | SCHULZENTRUM VLOTHO 1 |
+| 8 | Sa 14.11.2026 19:00 | TUS MÖLLBERGEN 2 - TG HERFORD 1 | 28:26 | beendet | SPARKASSEN-ARENA |
+| 8 | Sa 14.11.2026 19:15 | HSG HÜLLHORST - HSG PORTA WESTFALICA | 20:21 | beendet | GESAMTSCHULE HüLLHORST |
+| 8 | So 15.11.2026 16:15 | TUS HARTUM - TUSPO Meißen | 27:27 | beendet | VERBUNDSCHULE HILLE |
 | 8 | Mo 16.11.2026 20:15 | SG BÜNDE-DÜNNE II - HSG HANDBALL LEMGO 3 | 23:28 | beendet | SIEGFRIED-MONING-SPORTHALLE |
 | 9 | Sa 21.11.2026 17:00 | TUSPO Meißen - TSV BÖSINGFELD | 34:33 | beendet | HAUPTSCHULE DANKERSEN |
 | 9 | Sa 21.11.2026 17:00 | LIT 1912 IV - HSG HÜLLHORST | 23:25 | beendet | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
@@ -67,49 +122,165 @@ Alle 8 Spiele aller Mannschaften, nach Termin sortiert.
 | 9 | Sa 21.11.2026 18:00 | VFL HANDBALL MENNIGHÜFFEN II - TUS MÖLLBERGEN 2 | 30:30 | beendet | N.H.MENNIGHüFFEN |
 | 9 | Sa 21.11.2026 18:15 | TUS WESTFALIA VLOTHO-UFFELN - SG BÜNDE-DÜNNE II | 26:24 | beendet | SCHULZENTRUM VLOTHO 1 |
 | 9 | Sa 21.11.2026 18:30 | HANDBALL BAD SALZUFLEN 2 - HSG PORTA WESTFALICA | 29:32 | beendet | NEUES SCHULZENTRUM ASPE |
+| 10 | Sa 28.11.2026 16:30 | SG BÜNDE-DÜNNE II - HANDBALL BAD SALZUFLEN 2 | 14:16 | beendet | GYMNASIUM AM MARKT |
+| 10 | Sa 28.11.2026 17:00 | HCE BAD OEYNHAUSEN - TUS WESTFALIA VLOTHO-UFFELN | 28:23 | beendet | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 10 | Sa 28.11.2026 19:15 | HSG HÜLLHORST - TUSPO Meißen | 30:26 | beendet | GESAMTSCHULE HüLLHORST |
+| 10 | So 29.11.2026 17:00 | TUS HARTUM - VFL HANDBALL MENNIGHÜFFEN II | 25:33 | beendet | SPORTHALLE HOLZHAUSEN |
+| 10 | So 29.11.2026 17:30 | HSG PORTA WESTFALICA - LIT 1912 IV | 46:28 | beendet | KARL-KRüGER-HALLE |
+| 10 | Di 01.12.2026 20:30 | TUS MÖLLBERGEN 2 - HSG HANDBALL LEMGO 3 | - | ausstehend | SPARKASSEN-ARENA |
+| 11 | Sa 05.12.2026 16:30 | SG BÜNDE-DÜNNE II - HCE BAD OEYNHAUSEN | - | ausstehend | GYMNASIUM AM MARKT |
+| 11 | Sa 05.12.2026 18:00 | TG HERFORD 1 - HSG HÜLLHORST | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 11 | Sa 05.12.2026 18:15 | TUS WESTFALIA VLOTHO-UFFELN - TUS MÖLLBERGEN 2 | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 11 | Sa 05.12.2026 19:00 | HSG HANDBALL LEMGO 3 - TUS HARTUM | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 11 | Sa 05.12.2026 19:00 | HANDBALL BAD SALZUFLEN 2 - LIT 1912 IV | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 11 | Sa 05.12.2026 19:00 | VFL HANDBALL MENNIGHÜFFEN II - TSV BÖSINGFELD | - | ausstehend | N.H.MENNIGHüFFEN |
+| 11 | So 06.12.2026 15:00 | TUSPO Meißen - HSG PORTA WESTFALICA | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 12 | Sa 12.12.2026 16:00 | TSV BÖSINGFELD - HSG HANDBALL LEMGO 3 | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 12 | Sa 12.12.2026 16:45 | HANDBALL BAD SALZUFLEN 2 - HCE BAD OEYNHAUSEN | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 12 | Sa 12.12.2026 17:00 | TUS MÖLLBERGEN 2 - SG BÜNDE-DÜNNE II | - | ausstehend | SPARKASSEN-ARENA |
+| 12 | Sa 12.12.2026 19:00 | LIT 1912 IV - TUSPO Meißen | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 12 | Sa 12.12.2026 19:15 | HSG HÜLLHORST - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 12 | So 13.12.2026 15:00 | TUS HARTUM - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | SPORTHALLE HOLZHAUSEN |
+| 12 | So 13.12.2026 17:30 | HSG PORTA WESTFALICA - TG HERFORD 1 | - | ausstehend | KARL-KRüGER-HALLE |
+| 13 | Sa 19.12.2026 14:00 | VFL HANDBALL MENNIGHÜFFEN II - HSG PORTA WESTFALICA | - | ausstehend | N.H.MENNIGHüFFEN |
+| 13 | Sa 19.12.2026 16:30 | SG BÜNDE-DÜNNE II - TUS HARTUM | - | ausstehend | GYMNASIUM AM MARKT |
+| 13 | Sa 19.12.2026 17:00 | HCE BAD OEYNHAUSEN - TUS MÖLLBERGEN 2 | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 13 | Sa 19.12.2026 18:00 | TG HERFORD 1 - LIT 1912 IV | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 13 | Sa 19.12.2026 18:15 | TUS WESTFALIA VLOTHO-UFFELN - TSV BÖSINGFELD | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 13 | Sa 19.12.2026 19:15 | HSG HANDBALL LEMGO 3 - HSG HÜLLHORST | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 13 | So 20.12.2026 15:00 | TUSPO Meißen - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 6 | Do 14.01.2027 19:30 | HCE BAD OEYNHAUSEN - TUSPO Meißen | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 14 | Sa 23.01.2027 16:30 | SG BÜNDE-DÜNNE II - TSV BÖSINGFELD | - | ausstehend | GYMNASIUM AM MARKT |
+| 14 | Sa 23.01.2027 17:00 | HCE BAD OEYNHAUSEN - TUS HARTUM | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 14 | Sa 23.01.2027 17:00 | TUS MÖLLBERGEN 2 - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | SPARKASSEN-ARENA |
+| 14 | Sa 23.01.2027 18:00 | TUS WESTFALIA VLOTHO-UFFELN - HSG HÜLLHORST | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 14 | Sa 23.01.2027 18:00 | TG HERFORD 1 - TUSPO Meißen | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 14 | Sa 23.01.2027 19:00 | VFL HANDBALL MENNIGHÜFFEN II - LIT 1912 IV | - | ausstehend | N.H.MENNIGHüFFEN |
+| 14 | Sa 23.01.2027 19:00 | HSG HANDBALL LEMGO 3 - HSG PORTA WESTFALICA | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 15 | Fr 29.01.2027 15:00 | TUSPO Meißen - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 15 | Sa 30.01.2027 15:30 | TUS HARTUM - TUS MÖLLBERGEN 2 | - | ausstehend | SPORTHALLE HOLZHAUSEN |
+| 15 | Sa 30.01.2027 15:30 | LIT 1912 IV - HSG HANDBALL LEMGO 3 | - | ausstehend | SPORTHALLE NETTELSTEDT |
+| 15 | Sa 30.01.2027 16:15 | HANDBALL BAD SALZUFLEN 2 - TG HERFORD 1 | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 15 | Sa 30.01.2027 18:15 | TUS WESTFALIA VLOTHO-UFFELN - HSG PORTA WESTFALICA | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 15 | Sa 30.01.2027 19:15 | HSG HÜLLHORST - SG BÜNDE-DÜNNE II | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 15 | Sa 06.02.2027 17:30 | TSV BÖSINGFELD - HCE BAD OEYNHAUSEN | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 16 | Sa 13.02.2027 16:30 | SG BÜNDE-DÜNNE II - HSG PORTA WESTFALICA | - | ausstehend |  |
+| 16 | Sa 13.02.2027 17:00 | HCE BAD OEYNHAUSEN - HSG HÜLLHORST | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 16 | Sa 13.02.2027 18:00 | HSG HANDBALL LEMGO 3 - TUSPO Meißen | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 16 | Sa 13.02.2027 18:15 | TUS WESTFALIA VLOTHO-UFFELN - LIT 1912 IV | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 16 | Sa 13.02.2027 19:00 | VFL HANDBALL MENNIGHÜFFEN II - TG HERFORD 1 | - | ausstehend | N.H.MENNIGHüFFEN |
+| 16 | So 14.02.2027 15:00 | TUS HARTUM - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | VERBUNDSCHULE HILLE |
+| 16 | So 14.02.2027 17:00 | TUS MÖLLBERGEN 2 - TSV BÖSINGFELD | - | ausstehend | SPARKASSEN-ARENA |
+| 17 | Sa 20.02.2027 16:15 | HANDBALL BAD SALZUFLEN 2 - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 17 | Sa 20.02.2027 17:00 | LIT 1912 IV - SG BÜNDE-DÜNNE II | - | ausstehend | SPORTHALLE NETTELSTEDT |
+| 17 | Sa 20.02.2027 17:30 | TSV BÖSINGFELD - TUS HARTUM | - | ausstehend |  |
+| 17 | Sa 20.02.2027 19:15 | HSG HÜLLHORST - TUS MÖLLBERGEN 2 | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 17 | So 21.02.2027 15:00 | TUSPO Meißen - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 17 | So 21.02.2027 16:00 | TG HERFORD 1 - HSG HANDBALL LEMGO 3 | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 17 | So 21.02.2027 17:30 | HSG PORTA WESTFALICA - HCE BAD OEYNHAUSEN | - | ausstehend | KARL-KRüGER-HALLE |
+| 18 | Sa 27.02.2027 16:30 | SG BÜNDE-DÜNNE II - TUSPO Meißen | - | ausstehend | GYMNASIUM AM MARKT |
+| 18 | Sa 27.02.2027 17:00 | TUS MÖLLBERGEN 2 - HSG PORTA WESTFALICA | - | ausstehend | SPARKASSEN-ARENA |
+| 18 | Sa 27.02.2027 17:00 | HCE BAD OEYNHAUSEN - LIT 1912 IV | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 18 | Sa 27.02.2027 17:30 | TSV BÖSINGFELD - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 18 | Sa 27.02.2027 18:15 | TUS WESTFALIA VLOTHO-UFFELN - TG HERFORD 1 | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 18 | Sa 27.02.2027 19:00 | HSG HANDBALL LEMGO 3 - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 18 | So 28.02.2027 15:00 | TUS HARTUM - HSG HÜLLHORST | - | ausstehend | VERBUNDSCHULE HILLE |
+| 19 | Sa 06.03.2027 16:15 | HANDBALL BAD SALZUFLEN 2 - HSG HANDBALL LEMGO 3 | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 19 | Sa 06.03.2027 16:30 | TG HERFORD 1 - SG BÜNDE-DÜNNE II | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 19 | Sa 06.03.2027 18:00 | VFL HANDBALL MENNIGHÜFFEN II - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | N.H.MENNIGHüFFEN |
+| 19 | Sa 06.03.2027 19:15 | HSG HÜLLHORST - TSV BÖSINGFELD | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 19 | So 07.03.2027 13:00 | LIT 1912 IV - TUS MÖLLBERGEN 2 | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 19 | So 07.03.2027 15:00 | TUSPO Meißen - HCE BAD OEYNHAUSEN | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 19 | So 07.03.2027 17:30 | HSG PORTA WESTFALICA - TUS HARTUM | - | ausstehend | KARL-KRüGER-HALLE |
+| 20 | Sa 13.03.2027 15:00 | TUS MÖLLBERGEN 2 - TUSPO Meißen | - | ausstehend | SPARKASSEN-ARENA |
+| 20 | Sa 13.03.2027 16:30 | SG BÜNDE-DÜNNE II - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | GYMNASIUM AM MARKT |
+| 20 | Sa 13.03.2027 17:00 | HCE BAD OEYNHAUSEN - TG HERFORD 1 | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 20 | Sa 13.03.2027 17:30 | TSV BÖSINGFELD - HSG PORTA WESTFALICA | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 20 | Sa 13.03.2027 18:15 | TUS WESTFALIA VLOTHO-UFFELN - HSG HANDBALL LEMGO 3 | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 20 | Sa 13.03.2027 19:15 | HSG HÜLLHORST - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 20 | So 14.03.2027 15:00 | TUS HARTUM - LIT 1912 IV | - | ausstehend | VERBUNDSCHULE HILLE |
+| 21 | Sa 03.04.2027 16:00 | TG HERFORD 1 - TUS MÖLLBERGEN 2 | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 21 | Sa 03.04.2027 16:30 | HANDBALL BAD SALZUFLEN 2 - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 21 | Sa 03.04.2027 18:00 | HSG HANDBALL LEMGO 3 - SG BÜNDE-DÜNNE II | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 21 | Sa 03.04.2027 18:00 | VFL HANDBALL MENNIGHÜFFEN II - HCE BAD OEYNHAUSEN | - | ausstehend | N.H.MENNIGHüFFEN |
+| 21 | Sa 03.04.2027 18:30 | HSG PORTA WESTFALICA - HSG HÜLLHORST | - | ausstehend | KARL-KRüGER-HALLE |
+| 21 | So 04.04.2027 13:00 | LIT 1912 IV - TSV BÖSINGFELD | - | ausstehend | SPORTHALLE HOLZHAUSEN |
+| 21 | So 04.04.2027 15:00 | TUSPO Meißen - TUS HARTUM | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 22 | Fr 09.04.2027 20:00 | SG BÜNDE-DÜNNE II - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | GYMNASIUM AM MARKT |
+| 22 | Sa 10.04.2027 15:00 | TUS MÖLLBERGEN 2 - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | SPARKASSEN-ARENA |
+| 22 | Sa 10.04.2027 17:00 | HCE BAD OEYNHAUSEN - HSG HANDBALL LEMGO 3 | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 22 | Sa 10.04.2027 17:30 | TSV BÖSINGFELD - TUSPO Meißen | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 22 | Sa 10.04.2027 19:15 | HSG HÜLLHORST - LIT 1912 IV | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 22 | So 11.04.2027 15:00 | TUS HARTUM - TG HERFORD 1 | - | ausstehend | VERBUNDSCHULE HILLE |
+| 22 | So 11.04.2027 17:30 | HSG PORTA WESTFALICA - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | KARL-KRüGER-HALLE |
+| 23 | Sa 17.04.2027 16:00 | TG HERFORD 1 - TSV BÖSINGFELD | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 23 | Sa 17.04.2027 16:15 | HANDBALL BAD SALZUFLEN 2 - SG BÜNDE-DÜNNE II | - | ausstehend | NEUES SCHULZENTRUM ASPE |
+| 23 | Sa 17.04.2027 18:00 | TUS WESTFALIA VLOTHO-UFFELN - HCE BAD OEYNHAUSEN | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 23 | Sa 17.04.2027 18:00 | VFL HANDBALL MENNIGHÜFFEN II - TUS HARTUM | - | ausstehend | N.H.MENNIGHüFFEN |
+| 23 | Sa 17.04.2027 18:00 | HSG HANDBALL LEMGO 3 - TUS MÖLLBERGEN 2 | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 23 | So 18.04.2027 14:00 | LIT 1912 IV - HSG PORTA WESTFALICA | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 23 | So 18.04.2027 15:00 | TUSPO Meißen - HSG HÜLLHORST | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 24 | Sa 24.04.2027 15:00 | TUS MÖLLBERGEN 2 - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | SPARKASSEN-ARENA |
+| 24 | Sa 24.04.2027 15:00 | LIT 1912 IV - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 24 | Sa 24.04.2027 17:00 | HCE BAD OEYNHAUSEN - SG BÜNDE-DÜNNE II | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 24 | Sa 24.04.2027 17:30 | TSV BÖSINGFELD - VFL HANDBALL MENNIGHÜFFEN II | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 24 | Sa 24.04.2027 18:30 | HSG PORTA WESTFALICA - TUSPO Meißen | - | ausstehend | KARL-KRüGER-HALLE |
+| 24 | Sa 24.04.2027 19:15 | HSG HÜLLHORST - TG HERFORD 1 | - | ausstehend | GESAMTSCHULE HüLLHORST |
+| 24 | So 25.04.2027 15:00 | TUS HARTUM - HSG HANDBALL LEMGO 3 | - | ausstehend | VERBUNDSCHULE HILLE |
+| 25 | Sa 01.05.2027 18:00 | VFL HANDBALL MENNIGHÜFFEN II - HSG HÜLLHORST | - | ausstehend | N.H.MENNIGHüFFEN |
+| 25 | Sa 01.05.2027 18:00 | TG HERFORD 1 - HSG PORTA WESTFALICA | - | ausstehend | ERNST-BARLACH-REALSCHULE |
+| 25 | Sa 01.05.2027 18:15 | TUS WESTFALIA VLOTHO-UFFELN - TUS HARTUM | - | ausstehend | SCHULZENTRUM VLOTHO 1 |
+| 25 | So 02.05.2027 14:45 | SG BÜNDE-DÜNNE II - TUS MÖLLBERGEN 2 | - | ausstehend | GYMNASIUM AM MARKT |
+| 25 | So 02.05.2027 15:00 | TUSPO Meißen - LIT 1912 IV | - | ausstehend | HAUPTSCHULE DANKERSEN |
+| 25 | So 02.05.2027 16:30 | HCE BAD OEYNHAUSEN - HANDBALL BAD SALZUFLEN 2 | - | ausstehend | SCHULZENTRUM NORD EIDINGHAUSEN |
+| 25 | So 02.05.2027 18:00 | HSG HANDBALL LEMGO 3 - TSV BÖSINGFELD | - | ausstehend | VOLKER-ZERBE-HALLE (SPORTHALLE HELDMANNSKAMP) |
+| 26 | Sa 08.05.2027 14:00 | LIT 1912 IV - TG HERFORD 1 | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
+| 26 | Sa 08.05.2027 17:00 | TUS MÖLLBERGEN 2 - HCE BAD OEYNHAUSEN | - | ausstehend | SPARKASSEN-ARENA |
+| 26 | Sa 08.05.2027 17:30 | TSV BÖSINGFELD - TUS WESTFALIA VLOTHO-UFFELN | - | ausstehend | SCHULZENTRUM HACKEMACK |
+| 26 | Sa 08.05.2027 19:15 | HSG HÜLLHORST - HSG HANDBALL LEMGO 3 | - | ausstehend | GESAMTSCHULE HüLLHORST |
 
 ## Kader und Spielerstatistik (Saison)
 
 | Nr | Name | Spiele | Tore | davon 7m | 7m-Versuche | Verwarnungen | 2-Min | Disqualifikationen |
 |---|---|---|---|---|---|---|---|---|
-| 31 | Tom-Niklas Koch | 7 | 55 | 28 | 34 | 0 | 0 | 0 |
-| 23 | Tim Benjamin Koebke | 9 | 51 | 11 | 17 | 1 | 2 | 0 |
-| 2 | Marvin Erdbruegger | 9 | 29 | 0 | 0 | 1 | 7 | 0 |
+| 31 | Tom-Niklas Koch | 8 | 59 | 30 | 36 | 0 | 0 | 0 |
+| 23 | Tim Benjamin Koebke | 10 | 52 | 11 | 17 | 2 | 2 | 0 |
+| 2 | Marvin Erdbruegger | 10 | 33 | 0 | 0 | 2 | 7 | 0 |
 | 99 | Marvin Fransmeier | 7 | 16 | 1 | 1 | 0 | 1 | 0 |
-| 8 | Marlo Erdbruegger | 8 | 13 | 1 | 2 | 3 | 4 | 0 |
-| 11 | Rune Fiefstück | 8 | 13 | 1 | 1 | 0 | 3 | 0 |
-| 24 | Nico Monien | 7 | 12 | 0 | 0 | 1 | 2 | 0 |
-| 3 | Tim Ahrend | 9 | 10 | 0 | 0 | 0 | 3 | 0 |
-| 95 | Finn Louis Dieckmann | 8 | 9 | 1 | 1 | 0 | 0 | 0 |
-| 13 | Conner Brinkmeyer | 6 | 6 | 0 | 0 | 0 | 1 | 0 |
-| 4 | Jonah Holverscheid | 7 | 6 | 0 | 0 | 0 | 1 | 0 |
+| 11 | Rune Fiefstück | 9 | 15 | 1 | 1 | 0 | 3 | 0 |
+| 8 | Marlo Erdbruegger | 9 | 14 | 1 | 2 | 4 | 4 | 0 |
+| 24 | Nico Monien | 8 | 12 | 0 | 0 | 1 | 2 | 0 |
+| 3 | Tim Ahrend | 10 | 10 | 0 | 0 | 0 | 3 | 0 |
+| 95 | Finn Louis Dieckmann | 9 | 9 | 1 | 1 | 0 | 0 | 0 |
+| 13 | Conner Brinkmeyer | 7 | 8 | 0 | 0 | 0 | 1 | 0 |
+| 4 | Jonah Holverscheid | 8 | 6 | 0 | 0 | 0 | 1 | 0 |
 | 10 | Nico Mailänder | 1 | 3 | 0 | 0 | 1 | 0 | 0 |
+| 7 | Tom Schuster | 9 | 3 | 0 | 0 | 0 | 0 | 0 |
 | 5 | Nico Schneidmiller | 3 | 3 | 0 | 2 | 0 | 0 | 0 |
-| 7 | Tom Schuster | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 34 | Fabian Schaaf | 2 | 2 | 0 | 0 | 0 | 1 | 0 |
 | 9 | Arne Halstenberg | 1 | 2 | 0 | 0 | 0 | 1 | 0 |
+| 34 | Fabian Schaaf | 2 | 2 | 0 | 0 | 0 | 1 | 0 |
 | 6 | Dennis Peter | 1 | 1 | 0 | 0 | 0 | 1 | 1 |
 | 9 | Janis Leon Holdmann | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
-| 0 | Michael Schaaf | 8 | 0 | 0 | 0 | 3 | 0 | 0 |
-| 6 | Dennis Specht | 9 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 0 | Michael Schaaf | 9 | 0 | 0 | 0 | 3 | 0 | 0 |
+| 6 | Dennis Specht | 10 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 0 | Raoul Wittemeier | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 1 | Sebastian Heisig | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 27 | Nils ole Bonus | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16 | Malte Nehl | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 22 | Christoph Erdbruegger | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 19 | Erik Ferdinand Meier | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 26 | Maurice Hippel | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Beste Torschützen der anderen Mannschaften der Liga
 
-- HSG HANDBALL LEMGO 3: #11 Anton Schirneker-Reineke (55 Tore in 8 Spielen), #9 Gleb Wiebe (42 Tore in 9 Spielen), #14 Leon Nolte (22 Tore in 9 Spielen), #22 Lennon Bollmeier (18 Tore in 9 Spielen), #7 Hannes Bley (17 Tore in 8 Spielen)
-- TUSPO Meißen: #6 Liam Nofz (54 Tore in 8 Spielen), #11 Nicolai Burzlaff (34 Tore in 7 Spielen), #96 Marius Ibe (30 Tore in 7 Spielen), #8 Jannik Backhaus (18 Tore in 8 Spielen), #3 John Edwin Braun (17 Tore in 8 Spielen)
-- TSV BÖSINGFELD: #3 Hannes Heitkamp (79 Tore in 10 Spielen), #6 Nico Korbach (53 Tore in 9 Spielen), #2 Can Luca Sagir (33 Tore in 9 Spielen), #86 Lukas Hoppenberg (26 Tore in 10 Spielen), #44 Timo Schnare (26 Tore in 8 Spielen)
-- LIT 1912 IV: #17 Tim Westerhoff (49 Tore in 9 Spielen), #23 Dennis Borcherding (45 Tore in 6 Spielen), #20 Kaylen Ralf Kaiser (28 Tore in 8 Spielen), #24 Jonas Hohorst (21 Tore in 7 Spielen), #4 Lennart Julius Kruse (16 Tore in 9 Spielen)
-- HSG HÜLLHORST: #33 Timo Wittkoetter (43 Tore in 8 Spielen), #2 Niklas Depping (39 Tore in 9 Spielen), #24 Jonas Balke (38 Tore in 9 Spielen), #10 Benedict Els (23 Tore in 8 Spielen), #15 Florian Stallmann (19 Tore in 6 Spielen)
-- HCE BAD OEYNHAUSEN: #14 Tobias Nick (59 Tore in 7 Spielen), #21 Calvin Krone (46 Tore in 7 Spielen), #11 Lukas Schomburg (20 Tore in 8 Spielen), #31 Armel Rapic (19 Tore in 7 Spielen), #13 Jannis Josef Han-Voth (19 Tore in 7 Spielen)
+- HANDBALL BAD SALZUFLEN 2: #3 Marcel Heumann (60 Tore in 10 Spielen), #24 Moritz Sibma (54 Tore in 10 Spielen), #15 Jannik Mader (44 Tore in 10 Spielen), #26 Amir Sukurica (27 Tore in 10 Spielen), #7 Henri Speckmann (20 Tore in 9 Spielen)
+- HSG HÜLLHORST: #2 Niklas Depping (48 Tore in 10 Spielen), #33 Timo Wittkoetter (43 Tore in 8 Spielen), #24 Jonas Balke (39 Tore in 10 Spielen), #15 Florian Stallmann (30 Tore in 7 Spielen), #10 Benedict Els (24 Tore in 9 Spielen)
+- HSG PORTA WESTFALICA: #8 Julian Ekkert (56 Tore in 10 Spielen), #13 Joost Nottmeier (50 Tore in 10 Spielen), #11 Justin Pauser (46 Tore in 9 Spielen), #4 Niklas Delius (46 Tore in 9 Spielen), #3 Lukas Jurys (39 Tore in 10 Spielen)
+- LIT 1912 IV: #17 Tim Westerhoff (59 Tore in 10 Spielen), #23 Dennis Borcherding (45 Tore in 6 Spielen), #20 Kaylen Ralf Kaiser (29 Tore in 9 Spielen), #24 Jonas Hohorst (22 Tore in 8 Spielen), #4 Lennart Julius Kruse (17 Tore in 10 Spielen)
+- TUSPO Meißen: #6 Liam Nofz (59 Tore in 9 Spielen), #11 Nicolai Burzlaff (39 Tore in 8 Spielen), #96 Marius Ibe (35 Tore in 8 Spielen), #8 Jannik Backhaus (24 Tore in 9 Spielen), #3 John Edwin Braun (18 Tore in 9 Spielen)
 - TG HERFORD 1: #11 Fabian Wittenborn (56 Tore in 9 Spielen), #8 Levin Hertel (37 Tore in 10 Spielen), #27 Christian Skusa (31 Tore in 9 Spielen), #2 Tim Rusnak (31 Tore in 8 Spielen), #15 Philipp Bucceri (24 Tore in 3 Spielen)
-- TUS HARTUM: #5 Till Riechmann (67 Tore in 9 Spielen), #14 Tom-Bennet Lichtenberg (43 Tore in 9 Spielen), #29 Jannis Obst (29 Tore in 9 Spielen), #9 Lucas Wiese (22 Tore in 9 Spielen), #16 Maik Rubin (20 Tore in 9 Spielen)
-- VFL HANDBALL MENNIGHÜFFEN II: #35 Kevin Eickmeier (50 Tore in 7 Spielen), #24 Lennard Fransmeier (44 Tore in 9 Spielen), #4 Tim Oliver Strauch (19 Tore in 7 Spielen), #5 Fabian Cardinal (18 Tore in 5 Spielen), #22 Tobias Pape (17 Tore in 8 Spielen)
+- VFL HANDBALL MENNIGHÜFFEN II: #35 Kevin Eickmeier (56 Tore in 8 Spielen), #24 Lennard Fransmeier (47 Tore in 10 Spielen), #5 Fabian Cardinal (29 Tore in 6 Spielen), #4 Tim Oliver Strauch (20 Tore in 8 Spielen), #44 Andreas Kreft (17 Tore in 9 Spielen)
+- TSV BÖSINGFELD: #3 Hannes Heitkamp (79 Tore in 10 Spielen), #6 Nico Korbach (53 Tore in 9 Spielen), #2 Can Luca Sagir (33 Tore in 9 Spielen), #86 Lukas Hoppenberg (26 Tore in 10 Spielen), #44 Timo Schnare (26 Tore in 8 Spielen)
+- HSG HANDBALL LEMGO 3: #11 Anton Schirneker-Reineke (55 Tore in 8 Spielen), #9 Gleb Wiebe (42 Tore in 9 Spielen), #14 Leon Nolte (22 Tore in 9 Spielen), #22 Lennon Bollmeier (18 Tore in 9 Spielen), #7 Hannes Bley (17 Tore in 8 Spielen)
+- TUS WESTFALIA VLOTHO-UFFELN: #17 Liam Heinemann (56 Tore in 9 Spielen), #7 Bastian Endler (42 Tore in 9 Spielen), #10 Louis Huxoll (37 Tore in 7 Spielen), #11 Julian Osha (29 Tore in 9 Spielen), #23 Michael Ziemann (26 Tore in 8 Spielen)
+- HCE BAD OEYNHAUSEN: #14 Tobias Nick (64 Tore in 8 Spielen), #21 Calvin Krone (48 Tore in 8 Spielen), #11 Lukas Schomburg (23 Tore in 9 Spielen), #31 Armel Rapic (21 Tore in 8 Spielen), #4 Robin Supe (20 Tore in 9 Spielen)
 - TUS MÖLLBERGEN 2: #34 Dustin Streitberger (67 Tore in 9 Spielen), #22 Tim Lennart Kohlmeier (43 Tore in 9 Spielen), #13 Leon Richter (30 Tore in 7 Spielen), #33 Marten Kollmeier (15 Tore in 8 Spielen), #15 Leopold Bantelmann (14 Tore in 7 Spielen)
-- TUS WESTFALIA VLOTHO-UFFELN: #17 Liam Heinemann (55 Tore in 8 Spielen), #7 Bastian Endler (39 Tore in 8 Spielen), #10 Louis Huxoll (34 Tore in 6 Spielen), #23 Michael Ziemann (24 Tore in 7 Spielen), #68 Nicklas Ruhnau (21 Tore in 9 Spielen)
-- HANDBALL BAD SALZUFLEN 2: #3 Marcel Heumann (54 Tore in 9 Spielen), #24 Moritz Sibma (51 Tore in 9 Spielen), #15 Jannik Mader (42 Tore in 9 Spielen), #26 Amir Sukurica (24 Tore in 9 Spielen), #7 Henri Speckmann (20 Tore in 9 Spielen)
-- HSG PORTA WESTFALICA: #8 Julian Ekkert (46 Tore in 9 Spielen), #13 Joost Nottmeier (43 Tore in 9 Spielen), #11 Justin Pauser (43 Tore in 8 Spielen), #3 Lukas Jurys (39 Tore in 9 Spielen), #4 Niklas Delius (35 Tore in 8 Spielen)
+- TUS HARTUM: #5 Till Riechmann (72 Tore in 10 Spielen), #14 Tom-Bennet Lichtenberg (47 Tore in 10 Spielen), #29 Jannis Obst (33 Tore in 10 Spielen), #13 Sven Steinmann (23 Tore in 10 Spielen), #9 Lucas Wiese (22 Tore in 10 Spielen)

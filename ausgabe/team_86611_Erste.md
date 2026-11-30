@@ -1,5 +1,5 @@
 # Erste (Team-ID 86611)
-Quelle: handball.net, abgerufen am 22.11.2026 20:36
+Quelle: handball.net, abgerufen am 30.11.2026 16:50
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: Oberliga MÄNNLICH (Phase 12646)
@@ -8,20 +8,20 @@ Liga/Runde: Oberliga MÄNNLICH (Phase 12646)
 
 | Platz | Mannschaft | Spiele | S | U | N | Tore | Diff | Punkte | Form |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | TSV Hahlen 1945 e.V. | 9 | 9 | 0 | 0 | 310:231 | 79 | 18 | WWWWW |
+| 1 | TSV Hahlen 1945 e.V. | 10 | 10 | 0 | 0 | 340:255 | 85 | 20 | WWWWW |
 | 2 | TUS SPENGE E.V. II | 9 | 7 | 1 | 1 | 296:270 | 26 | 15 | WWWWL |
 | 3 | HANDBALL BAD SALZUFLEN | 9 | 6 | 1 | 2 | 290:243 | 47 | 13 | WWLWW |
-| 4 | TV ISSELHORST 1 | 9 | 5 | 2 | 2 | 268:253 | 15 | 12 | WDWDL |
-| 5 | ASV SENDEN E.V. | 9 | 5 | 1 | 3 | 288:256 | 32 | 11 | LWWWW |
-| 6 | TuS 97 Bielefeld/Jöllenbeck Herren 1 | 9 | 5 | 1 | 3 | 255:243 | 12 | 11 | LLLWW |
-| 7 | TuS 09 Möllbergen e.V. | 8 | 3 | 1 | 4 | 217:241 | -24 | 7 | LWLDW |
-| 8 | SG BÜNDE-DÜNNE | 9 | 3 | 1 | 5 | 276:288 | -12 | 7 | LDWWL |
-| 9 | LIT 1912 NORDHEMMERN-NETTELSTEDT-MINDENERWALD-HOLZHAUSEN II III | 9 | 3 | 1 | 5 | 267:303 | -36 | 7 | WLDLW |
-| 10 | TUS BROCKHAGEN | 8 | 2 | 1 | 5 | 209:226 | -17 | 5 | LLDLL |
-| 11 | TG HÖRSTE | 8 | 2 | 1 | 5 | 248:260 | -12 | 5 | WLDLW |
-| 12 | VFL HANDBALL MENNIGHÜFFEN E.V. | 9 | 2 | 1 | 6 | 252:266 | -14 | 5 | LLDLL |
-| 13 | HSG Petershagen/Lahde | 9 | 2 | 0 | 7 | 261:304 | -43 | 4 | LWLLL |
-| 14 | HSG Werther/Borgholzhausen | 8 | 1 | 0 | 7 | 201:254 | -53 | 2 | WLLLL |
+| 4 | ASV SENDEN E.V. | 10 | 6 | 1 | 3 | 320:281 | 39 | 13 | WWWWW |
+| 5 | TV ISSELHORST 1 | 9 | 5 | 2 | 2 | 268:253 | 15 | 12 | WDWDL |
+| 6 | TuS 97 Bielefeld/Jöllenbeck Herren 1 | 10 | 5 | 1 | 4 | 280:275 | 5 | 11 | LLWWL |
+| 7 | TuS 09 Möllbergen e.V. | 9 | 4 | 1 | 4 | 245:266 | -21 | 9 | WLDWW |
+| 8 | SG BÜNDE-DÜNNE | 10 | 4 | 1 | 5 | 309:319 | -10 | 9 | DWWLW |
+| 9 | TG HÖRSTE | 9 | 3 | 1 | 5 | 289:293 | -4 | 7 | LDLWW |
+| 10 | LIT 1912 NORDHEMMERN-NETTELSTEDT-MINDENERWALD-HOLZHAUSEN II III | 9 | 3 | 1 | 5 | 267:303 | -36 | 7 | WLDLW |
+| 11 | TUS BROCKHAGEN | 9 | 2 | 1 | 6 | 240:259 | -19 | 5 | LDLLL |
+| 12 | VFL HANDBALL MENNIGHÜFFEN E.V. | 10 | 2 | 1 | 7 | 276:296 | -20 | 5 | LDLLL |
+| 13 | HSG Petershagen/Lahde | 10 | 2 | 0 | 8 | 286:332 | -46 | 4 | WLLLL |
+| 14 | HSG Werther/Borgholzhausen | 9 | 1 | 0 | 8 | 234:295 | -61 | 2 | LLLLL |
 
 ## Spielplan (alle Spiele der Saison)
 
@@ -36,7 +36,7 @@ Liga/Runde: Oberliga MÄNNLICH (Phase 12646)
 | 7 | Fr 16.10.2026 20:00 | HSG Werther/Borgholzhausen - SG BÜNDE-DÜNNE | Auswärts | 24:31 | beendet | 429 SPORTHALLE GESAMTSCHULE WERTHER |
 | 9 | So 15.11.2026 17:00 | ASV SENDEN E.V. - SG BÜNDE-DÜNNE | Auswärts | 32:31 | beendet | NEUE HALLE (1) IM SPORTPARK SENDEN |
 | 8 | Do 19.11.2026 20:00 | SG BÜNDE-DÜNNE - HSG Petershagen/Lahde | Heim | 30:21 | beendet | GYMNASIUM AM MARKT |
-| 10 | Sa 28.11.2026 18:45 | SG BÜNDE-DÜNNE - TUS BROCKHAGEN | Heim | - | ausstehend | GYMNASIUM AM MARKT |
+| 10 | Sa 28.11.2026 18:45 | SG BÜNDE-DÜNNE - TUS BROCKHAGEN | Heim | 33:31 | beendet | GYMNASIUM AM MARKT |
 | 11 | Sa 05.12.2026 18:45 | SG BÜNDE-DÜNNE - TuS 97 Bielefeld/Jöllenbeck Herren 1 | Heim | - | ausstehend | GYMNASIUM AM MARKT |
 | 12 | Sa 12.12.2026 19:00 | TuS 09 Möllbergen e.V. - SG BÜNDE-DÜNNE | Auswärts | - | ausstehend | SPARKASSEN-ARENA |
 | 13 | Fr 18.12.2026 20:00 | SG BÜNDE-DÜNNE - TG HÖRSTE | Heim | - | ausstehend | GYMNASIUM AM MARKT |
@@ -55,7 +55,7 @@ Liga/Runde: Oberliga MÄNNLICH (Phase 12646)
 
 ## Spielplan der gesamten Liga (Oberliga MÄNNLICH)
 
-Alle 181 Spiele aller Mannschaften, nach Termin sortiert.
+Alle 178 Spiele aller Mannschaften, nach Termin sortiert.
 
 | Runde | Termin | Ansetzung | Ergebnis | Status | Halle |
 |---|---|---|---|---|---|
@@ -120,13 +120,11 @@ Alle 181 Spiele aller Mannschaften, nach Termin sortiert.
 | 8 | Do 19.11.2026 20:00 | SG BÜNDE-DÜNNE - HSG Petershagen/Lahde | 30:21 | beendet | GYMNASIUM AM MARKT |
 | 1 | Fr 20.11.2026 20:00 | TG HÖRSTE - TuS 97 Bielefeld/Jöllenbeck Herren 1 | 36:39 | beendet | 434 SPORTHALLE MASCH HALLE I |
 | 2 | So 22.11.2026 18:00 | ASV SENDEN E.V. - HANDBALL BAD SALZUFLEN | 28:28 | beendet | NEUE HALLE (1) IM SPORTPARK SENDEN |
-| 10 | Fr 27.11.2026 20:00 | VFL HANDBALL MENNIGHÜFFEN E.V. - TSV Hahlen 1945 e.V. | - | ausstehend | N.H.MENNIGHüFFEN |
-| 10 | Fr 27.11.2026 20:00 | TG HÖRSTE - HSG Werther/Borgholzhausen | - | ausstehend | 434 SPORTHALLE MASCH HALLE I |
-| 10 | Fr 27.11.2026 20:00 | LIT 1912 NORDHEMMERN-NETTELSTEDT-MINDENERWALD-HOLZHAUSEN II III - HANDBALL BAD SALZUFLEN | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
-| 10 | Sa 28.11.2026 18:00 | TUS SPENGE E.V. II - TV ISSELHORST 1 | - | ausstehend | REALSCHULE SPENGE |
-| 10 | Sa 28.11.2026 18:00 | TuS 97 Bielefeld/Jöllenbeck Herren 1 - ASV SENDEN E.V. | - | ausstehend | REALSCHULE JöLLENBECK |
-| 10 | Sa 28.11.2026 18:45 | SG BÜNDE-DÜNNE - TUS BROCKHAGEN | - | ausstehend | GYMNASIUM AM MARKT |
-| 10 | Sa 28.11.2026 19:00 | TuS 09 Möllbergen e.V. - HSG Petershagen/Lahde | - | ausstehend | SPARKASSEN-ARENA |
+| 10 | Fr 27.11.2026 20:00 | VFL HANDBALL MENNIGHÜFFEN E.V. - TSV Hahlen 1945 e.V. | 24:30 | beendet | N.H.MENNIGHüFFEN |
+| 10 | Fr 27.11.2026 20:00 | TG HÖRSTE - HSG Werther/Borgholzhausen | 41:33 | beendet | 434 SPORTHALLE MASCH HALLE I |
+| 10 | Sa 28.11.2026 18:00 | TuS 97 Bielefeld/Jöllenbeck Herren 1 - ASV SENDEN E.V. | 25:32 | beendet | REALSCHULE JöLLENBECK |
+| 10 | Sa 28.11.2026 18:45 | SG BÜNDE-DÜNNE - TUS BROCKHAGEN | 33:31 | beendet | GYMNASIUM AM MARKT |
+| 10 | Sa 28.11.2026 19:00 | TuS 09 Möllbergen e.V. - HSG Petershagen/Lahde | 28:25 | beendet | SPARKASSEN-ARENA |
 | 11 | Sa 05.12.2026 17:00 | TSV Hahlen 1945 e.V. - HANDBALL BAD SALZUFLEN | - | ausstehend | SPORTHALLE HAHLER FELD |
 | 11 | Sa 05.12.2026 17:00 | HSG Werther/Borgholzhausen - TUS SPENGE E.V. II | - | ausstehend | 425 SPORTHALLE GESAMTSCHULE BORGHOLZH. |
 | 11 | Sa 05.12.2026 18:00 | HSG Petershagen/Lahde - TG HÖRSTE | - | ausstehend | WESER-HALLE LAHDE |
@@ -148,6 +146,7 @@ Alle 181 Spiele aller Mannschaften, nach Termin sortiert.
 | 13 | So 20.12.2026 17:00 | ASV SENDEN E.V. - TUS SPENGE E.V. II | - | ausstehend | NEUE HALLE (1) IM SPORTPARK SENDEN |
 | 13 | So 20.12.2026 17:00 | TuS 97 Bielefeld/Jöllenbeck Herren 1 - TuS 09 Möllbergen e.V. | - | ausstehend | REALSCHULE JöLLENBECK |
 | 15 | Do 31.12.2026 00:00 | VFL HANDBALL MENNIGHÜFFEN E.V. - SG BÜNDE-DÜNNE | - | ausstehend | N.H.MENNIGHüFFEN |
+| 10 | Do 31.12.2026 00:00 | TUS SPENGE E.V. II - TV ISSELHORST 1 | - | ausstehend | REALSCHULE SPENGE |
 | 12 | Fr 15.01.2027 20:00 | HANDBALL BAD SALZUFLEN - TV ISSELHORST 1 | - | ausstehend | NEUES SCHULZENTRUM ASPE |
 | 4 | Fr 15.01.2027 20:00 | HSG Werther/Borgholzhausen - TUS BROCKHAGEN | - | ausstehend | 429 SPORTHALLE GESAMTSCHULE WERTHER |
 | 2 | Fr 15.01.2027 20:00 | TuS 09 Möllbergen e.V. - TG HÖRSTE | - | ausstehend | SPARKASSEN-ARENA |
@@ -171,6 +170,7 @@ Alle 181 Spiele aller Mannschaften, nach Termin sortiert.
 | 16 | Sa 06.02.2027 18:00 | TuS 97 Bielefeld/Jöllenbeck Herren 1 - VFL HANDBALL MENNIGHÜFFEN E.V. | - | ausstehend | REALSCHULE JöLLENBECK |
 | 16 | Sa 06.02.2027 19:00 | TuS 09 Möllbergen e.V. - TUS SPENGE E.V. II | - | ausstehend | SPARKASSEN-ARENA |
 | 16 | Sa 06.02.2027 19:30 | HSG Werther/Borgholzhausen - TV ISSELHORST 1 | - | ausstehend | 429 SPORTHALLE GESAMTSCHULE WERTHER |
+| 10 | Do 11.02.2027 19:15 | LIT 1912 NORDHEMMERN-NETTELSTEDT-MINDENERWALD-HOLZHAUSEN II III - HANDBALL BAD SALZUFLEN | - | ausstehend | SPORTHALLE NETTELSTEDT |
 | 17 | Fr 19.02.2027 20:00 | VFL HANDBALL MENNIGHÜFFEN E.V. - TuS 09 Möllbergen e.V. | - | ausstehend | N.H.MENNIGHüFFEN |
 | 17 | Fr 19.02.2027 20:30 | TUS BROCKHAGEN - HSG Werther/Borgholzhausen | - | ausstehend | 453 SPORTHALLE GRUNDSCHULE |
 | 17 | Sa 20.02.2027 18:30 | TV ISSELHORST 1 - HSG Petershagen/Lahde | - | ausstehend | 421 NEUE SPORTHALLE ISSELHORST |
@@ -236,53 +236,50 @@ Alle 181 Spiele aller Mannschaften, nach Termin sortiert.
 | 25 | So 02.05.2027 17:00 | ASV SENDEN E.V. - TG HÖRSTE | - | ausstehend | NEUE HALLE (1) IM SPORTPARK SENDEN |
 | 26 | Sa 08.05.2027 16:00 | LIT 1912 NORDHEMMERN-NETTELSTEDT-MINDENERWALD-HOLZHAUSEN II III - TV ISSELHORST 1 | - | ausstehend | HILLE-NORD-GRUNDSCHULE NORDHEMMERN |
 | 26 | Sa 08.05.2027 18:00 | TUS SPENGE E.V. II - ASV SENDEN E.V. | - | ausstehend | REALSCHULE SPENGE |
-| 26 | Sa 08.05.2027 18:00 | VFL HANDBALL MENNIGHÜFFEN E.V. - HSG Petershagen/Lahde | - | ausstehend | N.H.MENNIGHüFFEN |
 | 26 | Sa 08.05.2027 18:30 | HANDBALL BAD SALZUFLEN - HSG Werther/Borgholzhausen | - | ausstehend | NEUES SCHULZENTRUM ASPE |
-| 26 | Sa 08.05.2027 19:00 | TuS 09 Möllbergen e.V. - TuS 97 Bielefeld/Jöllenbeck Herren 1 | - | ausstehend | SPARKASSEN-ARENA |
-| 26 | Sa 08.05.2027 19:15 | TUS BROCKHAGEN - TSV Hahlen 1945 e.V. | - | ausstehend | 453 SPORTHALLE GRUNDSCHULE |
 
 ## Kader und Spielerstatistik (Saison)
 
 | Nr | Name | Spiele | Tore | davon 7m | 7m-Versuche | Verwarnungen | 2-Min | Disqualifikationen |
 |---|---|---|---|---|---|---|---|---|
-| 49 | Ben Luis Broecker | 9 | 47 | 1 | 1 | 1 | 4 | 0 |
+| 49 | Ben Luis Broecker | 10 | 54 | 1 | 1 | 1 | 6 | 0 |
 | 4 | Arne Ransiek | 7 | 46 | 0 | 0 | 2 | 3 | 0 |
-| 51 | Mika Fredrik Dankert | 9 | 33 | 0 | 0 | 1 | 2 | 2 |
-| 25 | Mark-Erik Schneider | 9 | 33 | 0 | 0 | 0 | 1 | 0 |
-| 8 | Nico Mailänder | 8 | 24 | 14 | 21 | 1 | 5 | 0 |
-| 17 | Joel Schulz | 8 | 23 | 0 | 0 | 4 | 2 | 0 |
-| 3 | Lukas Mailaender | 9 | 23 | 4 | 6 | 0 | 1 | 0 |
+| 51 | Mika Fredrik Dankert | 10 | 42 | 0 | 0 | 1 | 3 | 2 |
+| 25 | Mark-Erik Schneider | 10 | 36 | 0 | 0 | 0 | 1 | 0 |
+| 8 | Nico Mailänder | 9 | 31 | 18 | 26 | 1 | 5 | 0 |
+| 17 | Joel Schulz | 9 | 27 | 0 | 0 | 4 | 2 | 0 |
+| 3 | Lukas Mailaender | 10 | 23 | 4 | 6 | 0 | 1 | 0 |
 | 7 | Nils Sundermann | 9 | 22 | 0 | 0 | 2 | 3 | 1 |
-| 28 | Robin gil lee Temming | 9 | 7 | 0 | 0 | 1 | 1 | 0 |
-| 18 | Arne Halstenberg | 8 | 4 | 0 | 0 | 1 | 0 | 0 |
+| 28 | Robin gil lee Temming | 10 | 7 | 0 | 0 | 1 | 1 | 0 |
+| 18 | Arne Halstenberg | 9 | 6 | 0 | 0 | 1 | 0 | 0 |
+| 21 | Alexej Wiebe | 10 | 4 | 0 | 0 | 2 | 3 | 0 |
 | 10 | David Nobbe | 3 | 4 | 3 | 5 | 0 | 0 | 0 |
-| 21 | Alexej Wiebe | 9 | 3 | 0 | 0 | 1 | 2 | 0 |
-| 99 | Janis Leon Holdmann | 7 | 2 | 0 | 0 | 1 | 0 | 0 |
-| 5 | Jannes Westerheide | 6 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 13 | Christopher Fischer | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 12 | Joern Schlottmann | 9 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 2 | Conner Brinkmeyer | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 32 | Sören Halstenberg | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 99 | Janis Leon Holdmann | 8 | 2 | 0 | 0 | 1 | 0 | 0 |
+| 5 | Jannes Westerheide | 7 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 13 | Christopher Fischer | 9 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 12 | Joern Schlottmann | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 2 | Conner Brinkmeyer | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 32 | Sören Halstenberg | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 6 | Tom Luca Hellwig | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Dennis Specht | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | Daniel Habbe | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | Daniel Habbe | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0 | Jury Lütgen | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 23 | Dennis Moellering | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 23 | Dennis Moellering | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Jonas Koester | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | - | Tom-Niklas Koch | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Beste Torschützen der anderen Mannschaften der Liga
 
-- HSG Petershagen/Lahde: #4 Joel Damian Lange (49 Tore in 9 Spielen), #20 Niels Adriaan Fuchs (37 Tore in 8 Spielen), #3 Jonas Schaekel (32 Tore in 9 Spielen), #55 Marten Franke (27 Tore in 9 Spielen), #2 Fin Lasse Röbke (26 Tore in 6 Spielen)
+- TUS BROCKHAGEN: #24 Jan Mescher (34 Tore in 10 Spielen), #4 Till Bzdega (21 Tore in 9 Spielen), #22 Moritz Möllmann (19 Tore in 10 Spielen), #72 Nick Bzdega (18 Tore in 10 Spielen), #9 Yannec Ergun (18 Tore in 9 Spielen)
 - TUS SPENGE E.V. II: #8 Philipp Holtmann (67 Tore in 9 Spielen), #27 Jannick Osha (53 Tore in 9 Spielen), #25 Goswin Poerschke (31 Tore in 9 Spielen), #77 Andrei Astefanii (30 Tore in 9 Spielen), #95 Marc Schindler (23 Tore in 9 Spielen)
-- VFL HANDBALL MENNIGHÜFFEN E.V.: #2 Daniel Danowsky (47 Tore in 9 Spielen), #6 Marvin Vieregge (44 Tore in 8 Spielen), #11 Fynn Walter (40 Tore in 9 Spielen), #25 Mats Lennart Rinne (34 Tore in 8 Spielen), #43 Simon Harre (24 Tore in 9 Spielen)
-- HANDBALL BAD SALZUFLEN: #2 Marvin Anzer (42 Tore in 9 Spielen), #44 Fynn Sträter (40 Tore in 9 Spielen), #10 Nick ter Duis (36 Tore in 6 Spielen), #21 Marc-Ole Pöppelmeier (29 Tore in 9 Spielen), #5 Tom Ostrop (27 Tore in 8 Spielen)
+- VFL HANDBALL MENNIGHÜFFEN E.V.: #6 Marvin Vieregge (47 Tore in 9 Spielen), #2 Daniel Danowsky (47 Tore in 10 Spielen), #11 Fynn Walter (42 Tore in 10 Spielen), #25 Mats Lennart Rinne (38 Tore in 9 Spielen), #43 Simon Harre (29 Tore in 10 Spielen)
+- HANDBALL BAD SALZUFLEN: #2 Marvin Anzer (45 Tore in 9 Spielen), #44 Fynn Sträter (40 Tore in 9 Spielen), #10 Nick ter Duis (36 Tore in 6 Spielen), #21 Marc-Ole Pöppelmeier (29 Tore in 9 Spielen), #5 Tom Ostrop (27 Tore in 8 Spielen)
 - LIT 1912 NORDHEMMERN-NETTELSTEDT-MINDENERWALD-HOLZHAUSEN II III: #6 Aaron Schuette (43 Tore in 7 Spielen), #20 Hagen Viering (36 Tore in 6 Spielen), #24 Paul Scheibe (23 Tore in 5 Spielen), #31 Torben Meinking (22 Tore in 9 Spielen), #71 Michel Anton Schwarz (22 Tore in 9 Spielen)
-- TSV Hahlen 1945 e.V.: #8 Keanu Reimler (65 Tore in 8 Spielen), #7 Marten Kirchhoff (46 Tore in 9 Spielen), #16 Ruven Riechmann (43 Tore in 9 Spielen), #19 Luca Halstenberg (28 Tore in 8 Spielen), #10 Heinrich Maximilian Bredemeier (28 Tore in 6 Spielen)
+- TSV Hahlen 1945 e.V.: #8 Keanu Reimler (78 Tore in 9 Spielen), #7 Marten Kirchhoff (50 Tore in 10 Spielen), #16 Ruven Riechmann (47 Tore in 10 Spielen), #19 Luca Halstenberg (31 Tore in 9 Spielen), #10 Heinrich Maximilian Bredemeier (30 Tore in 7 Spielen)
 - TV ISSELHORST 1: #25 Alexander Wiese (55 Tore in 9 Spielen), #8 Moritz Lünstroth (51 Tore in 9 Spielen), #5 * * (38 Tore in 8 Spielen), #23 Jonathan Toelke (20 Tore in 8 Spielen), #22 Marlon Walhorn (19 Tore in 9 Spielen)
-- HSG Werther/Borgholzhausen: #24 Fynn Huxohl (39 Tore in 8 Spielen), #4 Louis Hartmann (38 Tore in 8 Spielen), #11 Jonas Leon Jürgensen (31 Tore in 8 Spielen), #77 Max Kleinepaehler (19 Tore in 8 Spielen), #32 Erik Sommer (18 Tore in 8 Spielen)
-- ASV SENDEN E.V.: #7 Luca Kuckhermann (50 Tore in 9 Spielen), #18 Jakob Janssen (43 Tore in 8 Spielen), #30 Nick Rueddenklau (37 Tore in 9 Spielen), #21 Matthias Hernzel (31 Tore in 9 Spielen), #19 Vincent Lukas (23 Tore in 9 Spielen)
-- TUS BROCKHAGEN: #24 Jan Mescher (29 Tore in 8 Spielen), #4 Till Bzdega (21 Tore in 8 Spielen), #9 Yannec Ergun (17 Tore in 7 Spielen), #22 Moritz Möllmann (17 Tore in 8 Spielen), #21 Jarne Max Mews (15 Tore in 8 Spielen)
-- TuS 97 Bielefeld/Jöllenbeck Herren 1: #13 Dominic Wehmeyer (46 Tore in 8 Spielen), #10 Adrian Boehnke (37 Tore in 8 Spielen), #24 Tim Lukas Ackermann (25 Tore in 9 Spielen), #21 Henning Fynn Koch (22 Tore in 8 Spielen), #7 Benny Gehring (20 Tore in 8 Spielen)
-- TuS 09 Möllbergen e.V.: #13 Nils Van Zuetphen (47 Tore in 7 Spielen), #2 William Schlaeger (44 Tore in 7 Spielen), #20 Edwin Lause (24 Tore in 7 Spielen), #34 Dustin Streitberger (20 Tore in 3 Spielen), #47 Kjell Watermann (19 Tore in 8 Spielen)
-- TG HÖRSTE: #21 Julius Hagemann (66 Tore in 8 Spielen), #71 Silvan Tarner (42 Tore in 7 Spielen), #34 Finn Moritz Niemann (23 Tore in 8 Spielen), #30 Silas Burstaedt (19 Tore in 5 Spielen), #20 Timon Lepper (18 Tore in 6 Spielen)
+- HSG Werther/Borgholzhausen: #24 Fynn Huxohl (48 Tore in 9 Spielen), #4 Louis Hartmann (43 Tore in 9 Spielen), #11 Jonas Leon Jürgensen (35 Tore in 9 Spielen), #32 Erik Sommer (21 Tore in 9 Spielen), #77 Max Kleinepaehler (21 Tore in 9 Spielen)
+- ASV SENDEN E.V.: #7 Luca Kuckhermann (56 Tore in 10 Spielen), #18 Jakob Janssen (53 Tore in 9 Spielen), #30 Nick Rueddenklau (40 Tore in 10 Spielen), #21 Matthias Hernzel (34 Tore in 10 Spielen), #11 Benedikt Otte (27 Tore in 9 Spielen)
+- HSG Petershagen/Lahde: #4 Joel Damian Lange (53 Tore in 10 Spielen), #20 Niels Adriaan Fuchs (37 Tore in 8 Spielen), #3 Jonas Schaekel (33 Tore in 10 Spielen), #2 Fin Lasse Röbke (31 Tore in 7 Spielen), #55 Marten Franke (28 Tore in 10 Spielen)
+- TuS 97 Bielefeld/Jöllenbeck Herren 1: #13 Dominic Wehmeyer (52 Tore in 9 Spielen), #10 Adrian Boehnke (39 Tore in 9 Spielen), #24 Tim Lukas Ackermann (27 Tore in 10 Spielen), #7 Benny Gehring (23 Tore in 9 Spielen), #21 Henning Fynn Koch (22 Tore in 9 Spielen)
+- TuS 09 Möllbergen e.V.: #2 William Schlaeger (51 Tore in 8 Spielen), #13 Nils Van Zuetphen (48 Tore in 8 Spielen), #20 Edwin Lause (27 Tore in 8 Spielen), #47 Kjell Watermann (22 Tore in 9 Spielen), #34 Dustin Streitberger (20 Tore in 3 Spielen)
+- TG HÖRSTE: #21 Julius Hagemann (74 Tore in 9 Spielen), #71 Silvan Tarner (50 Tore in 8 Spielen), #34 Finn Moritz Niemann (31 Tore in 9 Spielen), #20 Timon Lepper (20 Tore in 7 Spielen), #30 Silas Burstaedt (19 Tore in 5 Spielen)

@@ -1,5 +1,5 @@
 # EQ (Team-ID 87805)
-Quelle: handball.net, abgerufen am 22.11.2026 20:50
+Quelle: handball.net, abgerufen am 30.11.2026 17:07
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: BIHF E-Querfeld (Phase 13753)
@@ -18,8 +18,8 @@ Liga/Runde: BIHF E-Querfeld (Phase 13753)
 | 4 | So 11.10.2026 12:00 | SG Bünde-Dünne - HSG QUELLE/UMMELN | Heim | - | beendet | WESTERFELDSCHULE |
 | 5 | So 15.11.2026 16:30 | SG Bünde-Dünne - TVC ENGER | Heim | - | LIVE | GYMNASIUM AM MARKT |
 | 5 | So 15.11.2026 17:50 | JSG HANDBALL LÖMO II - SG Bünde-Dünne | Auswärts | - | beendet | GYMNASIUM AM MARKT |
-| 6 | So 29.11.2026 12:00 | TSG ALTENHAGEN-HEEPEN II - SG Bünde-Dünne | Auswärts | - | ausstehend | GYMNASIUM LöHNE |
-| 6 | So 29.11.2026 13:00 | SG Bünde-Dünne - JSG HANDBALL LÖMO II | Heim | - | ausstehend | GYMNASIUM LöHNE |
+| 6 | So 29.11.2026 12:00 | TSG ALTENHAGEN-HEEPEN II - SG Bünde-Dünne | Auswärts | - | beendet | GYMNASIUM LöHNE |
+| 6 | So 29.11.2026 13:00 | SG Bünde-Dünne - JSG HANDBALL LÖMO II | Heim | - | beendet | GYMNASIUM LöHNE |
 | 7 | So 13.12.2026 12:00 | JSG Bielefeld 07 II - SG Bünde-Dünne | Auswärts | - | ausstehend | SPORTHALLE BRAKE |
 | 7 | So 13.12.2026 12:40 | SG Bünde-Dünne - TuS 97 Bielefeld/Jöllenbeck | Heim | - | ausstehend | SPORTHALLE BRAKE |
 | 8 | So 24.01.2027 15:15 | SG Bünde-Dünne - TSG ALTENHAGEN-HEEPEN II | Heim | - | ausstehend | GYMNASIUM AM MARKT |
@@ -96,30 +96,30 @@ Alle 149 Spiele aller Mannschaften, nach Termin sortiert.
 | 5 | So 15.11.2026 16:30 | SG Bünde-Dünne - TVC ENGER | - | LIVE | GYMNASIUM AM MARKT |
 | 5 | So 15.11.2026 17:10 | TVC ENGER - JSG HANDBALL LÖMO II | - | beendet | GYMNASIUM AM MARKT |
 | 5 | So 15.11.2026 17:50 | JSG HANDBALL LÖMO II - SG Bünde-Dünne | - | beendet | GYMNASIUM AM MARKT |
-| 6 | So 29.11.2026 11:00 | JSG HANDBALL LÖMO II - TSG ALTENHAGEN-HEEPEN II | - | ausstehend | GYMNASIUM LöHNE |
-| 6 | So 29.11.2026 11:45 | TVC ENGER - VFL HERFORD II | - | ausstehend | GYMNASIUM ENGER |
-| 6 | So 29.11.2026 12:00 | TSG ALTENHAGEN-HEEPEN II - SG Bünde-Dünne | - | ausstehend | GYMNASIUM LöHNE |
-| 6 | So 29.11.2026 12:30 | JSG LENZINGHAUSEN-SPENGE II - JSG Bielefeld 07 II | - | ausstehend | REALSCHULE SPENGE |
-| 6 | So 29.11.2026 12:30 | HSG QUELLE/UMMELN - TSV OERLINGHAUSEN | - | ausstehend | SPORTHALLE UMMELN |
-| 6 | So 29.11.2026 12:35 | VFL HERFORD II - TuS 97 Bielefeld/Jöllenbeck II | - | ausstehend | GYMNASIUM ENGER |
-| 6 | So 29.11.2026 13:00 | SG Bünde-Dünne - JSG HANDBALL LÖMO II | - | ausstehend | GYMNASIUM LöHNE |
-| 6 | So 29.11.2026 13:00 | TSV OERLINGHAUSEN - DJK BLAU-WEISS BIELEFELD | - | ausstehend | SPORTHALLE UMMELN |
-| 6 | So 29.11.2026 13:15 | JSG Bielefeld 07 II - HSG EGB BIELEFELD | - | ausstehend | REALSCHULE SPENGE |
-| 6 | So 29.11.2026 13:25 | TuS 97 Bielefeld/Jöllenbeck II - TVC ENGER | - | ausstehend | GYMNASIUM ENGER |
-| 6 | So 29.11.2026 13:30 | DJK BLAU-WEISS BIELEFELD - HSG QUELLE/UMMELN | - | ausstehend | SPORTHALLE UMMELN |
-| 6 | So 29.11.2026 13:30 | JSG Bielefeld 07 - HTSF SENNE | - | ausstehend | SPORTHALLE BABENHAUSEN |
+| 6 | So 29.11.2026 11:00 | JSG HANDBALL LÖMO II - TSG ALTENHAGEN-HEEPEN II | - | beendet | GYMNASIUM LöHNE |
+| 6 | So 29.11.2026 11:45 | TVC ENGER - VFL HERFORD II | - | beendet | GYMNASIUM ENGER |
+| 6 | So 29.11.2026 12:00 | TSG ALTENHAGEN-HEEPEN II - SG Bünde-Dünne | - | beendet | GYMNASIUM LöHNE |
+| 6 | So 29.11.2026 12:30 | JSG LENZINGHAUSEN-SPENGE II - JSG Bielefeld 07 II | - | beendet | REALSCHULE SPENGE |
+| 6 | So 29.11.2026 12:30 | HSG QUELLE/UMMELN - TSV OERLINGHAUSEN | - | beendet | SPORTHALLE UMMELN |
+| 6 | So 29.11.2026 12:35 | VFL HERFORD II - TuS 97 Bielefeld/Jöllenbeck II | - | beendet | GYMNASIUM ENGER |
+| 6 | So 29.11.2026 13:00 | SG Bünde-Dünne - JSG HANDBALL LÖMO II | - | beendet | GYMNASIUM LöHNE |
+| 6 | So 29.11.2026 13:00 | TSV OERLINGHAUSEN - DJK BLAU-WEISS BIELEFELD | - | beendet | SPORTHALLE UMMELN |
+| 6 | So 29.11.2026 13:15 | JSG Bielefeld 07 II - HSG EGB BIELEFELD | - | beendet | REALSCHULE SPENGE |
+| 6 | So 29.11.2026 13:25 | TuS 97 Bielefeld/Jöllenbeck II - TVC ENGER | - | beendet | GYMNASIUM ENGER |
+| 6 | So 29.11.2026 13:30 | DJK BLAU-WEISS BIELEFELD - HSG QUELLE/UMMELN | - | beendet | SPORTHALLE UMMELN |
+| 6 | So 29.11.2026 13:30 | JSG Bielefeld 07 - HTSF SENNE | - | beendet | SPORTHALLE BABENHAUSEN |
 | 6 | So 29.11.2026 14:00 | HTSF SENNE - TuS 97 Bielefeld/Jöllenbeck | - | ausstehend | SPORTHALLE BABENHAUSEN |
-| 6 | So 29.11.2026 14:00 | HSG EGB BIELEFELD - JSG LENZINGHAUSEN-SPENGE II | - | ausstehend | REALSCHULE SPENGE |
-| 6 | So 29.11.2026 14:30 | TuS 97 Bielefeld/Jöllenbeck - JSG Bielefeld 07 | - | ausstehend | SPORTHALLE BABENHAUSEN |
+| 6 | So 29.11.2026 14:00 | HSG EGB BIELEFELD - JSG LENZINGHAUSEN-SPENGE II | - | beendet | REALSCHULE SPENGE |
+| 6 | So 29.11.2026 14:30 | TuS 97 Bielefeld/Jöllenbeck - JSG Bielefeld 07 | - | beendet | SPORTHALLE BABENHAUSEN |
 | 7 | Sa 12.12.2026 14:00 | VFL HERFORD II - HSG EGB BIELEFELD | - | ausstehend | KöNIGIN-MATHILDE-GYMNASIUM (SCHULHOF-HINTEN) |
 | 7 | Sa 12.12.2026 14:45 | HSG EGB BIELEFELD - JSG HANDBALL LÖMO II | - | ausstehend | KöNIGIN-MATHILDE-GYMNASIUM (SCHULHOF-HINTEN) |
 | 7 | Sa 12.12.2026 15:30 | JSG HANDBALL LÖMO II - VFL HERFORD II | - | ausstehend | KöNIGIN-MATHILDE-GYMNASIUM (SCHULHOF-HINTEN) |
-| 7 | So 13.12.2026 10:00 | TSG ALTENHAGEN-HEEPEN II - TVC ENGER | - | ausstehend | SPORTHALLE ALTENHAGEN |
 | 7 | So 13.12.2026 10:00 | DJK BLAU-WEISS BIELEFELD - JSG LENZINGHAUSEN-SPENGE II | - | ausstehend | SPORTHALLE STIEGHORST |
-| 7 | So 13.12.2026 10:40 | TVC ENGER - HSG QUELLE/UMMELN | - | ausstehend | SPORTHALLE ALTENHAGEN |
+| 7 | So 13.12.2026 10:00 | HSG QUELLE/UMMELN - TVC ENGER | - | ausstehend | SPORTHALLE UMMELN |
+| 7 | So 13.12.2026 10:40 | TVC ENGER - TSG ALTENHAGEN-HEEPEN II | - | ausstehend | SPORTHALLE UMMELN |
 | 7 | So 13.12.2026 10:40 | JSG LENZINGHAUSEN-SPENGE II - HTSF SENNE | - | ausstehend | SPORTHALLE STIEGHORST |
 | 7 | So 13.12.2026 11:00 | TuS 97 Bielefeld/Jöllenbeck II - TSV OERLINGHAUSEN | - | ausstehend | WESTERFELDSCHULE |
-| 7 | So 13.12.2026 11:20 | HSG QUELLE/UMMELN - TSG ALTENHAGEN-HEEPEN II | - | ausstehend | SPORTHALLE ALTENHAGEN |
+| 7 | So 13.12.2026 11:20 | TSG ALTENHAGEN-HEEPEN II - HSG QUELLE/UMMELN | - | ausstehend | SPORTHALLE UMMELN |
 | 7 | So 13.12.2026 11:20 | HTSF SENNE - DJK BLAU-WEISS BIELEFELD | - | ausstehend | SPORTHALLE STIEGHORST |
 | 7 | So 13.12.2026 12:00 | JSG Bielefeld 07 II - SG Bünde-Dünne | - | ausstehend | SPORTHALLE BRAKE |
 | 7 | So 13.12.2026 12:00 | TSV OERLINGHAUSEN - JSG Bielefeld 07 | - | ausstehend | WESTERFELDSCHULE |
@@ -191,33 +191,33 @@ Alle 149 Spiele aller Mannschaften, nach Termin sortiert.
 
 | Nr | Name | Spiele | Tore | davon 7m | 7m-Versuche | Verwarnungen | 2-Min | Disqualifikationen |
 |---|---|---|---|---|---|---|---|---|
-| 0 | Katja Schweitzer | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - | Finn Eimertenbrink | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 4 | Anton Diekmann | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 8 | Enno Kurzbach | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 3 | Justus Friedrich Borgstädt | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 12 | Theo Schleper | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 11 | Pauline Menke | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 8 | Bennet Grundorf | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 7 | Milla Bartz | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 10 | Henn Jarle Langer | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 11 | Kenoah Siekmann | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 6 | Theo Heibrock | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 9 | Finn Heidenreich | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | Theo Heibrock | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 9 | Finn Heidenreich | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 8 | Bennet Grundorf | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 7 | Milla Bartz | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10 | Henn Jarle Langer | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 8 | Enno Kurzbach | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 3 | Justus Friedrich Borgstädt | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 12 | Theo Schleper | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 | Pauline Menke | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | Katja Schweitzer | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
+| - | Finn Eimertenbrink | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 | Anton Diekmann | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Beste Torschützen der anderen Mannschaften der Liga
 
 - TSG ALTENHAGEN-HEEPEN II: keine Daten
 - JSG HANDBALL LÖMO II: keine Daten
-- JSG Bielefeld 07 II: keine Daten
-- TuS 97 Bielefeld/Jöllenbeck: keine Daten
-- JSG LENZINGHAUSEN-SPENGE II: keine Daten
-- TSV OERLINGHAUSEN: keine Daten
-- VFL HERFORD II: keine Daten
 - JSG Bielefeld 07: keine Daten
+- JSG Bielefeld 07 II: keine Daten
 - DJK BLAU-WEISS BIELEFELD: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck II: keine Daten
 - HSG QUELLE/UMMELN: keine Daten
 - TVC ENGER: keine Daten
-- HSG EGB BIELEFELD: keine Daten
+- TuS 97 Bielefeld/Jöllenbeck: keine Daten
+- JSG LENZINGHAUSEN-SPENGE II: keine Daten
+- TSV OERLINGHAUSEN: keine Daten
+- VFL HERFORD II: keine Daten
 - HTSF SENNE: keine Daten
+- HSG EGB BIELEFELD: keine Daten
