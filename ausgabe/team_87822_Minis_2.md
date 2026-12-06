@@ -1,5 +1,5 @@
 # Minis 2 (Team-ID 87822)
-Quelle: handball.net, abgerufen am 30.11.2026 17:14
+Quelle: handball.net, abgerufen am 06.12.2026 20:06
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: BIHF Minis (Phase 13754)
@@ -102,23 +102,23 @@ Alle 62 Spiele aller Mannschaften, nach Termin sortiert.
 ## Beste Torschützen der anderen Mannschaften der Liga
 
 - SG Bünde-Dünne: keine Daten
-- TVC ENGER: keine Daten
-- JSG HANDBALL LÖMO II: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck: keine Daten
 - JSG LENZINGHAUSEN-SPENGE: keine Daten
 - JSG Else-Wiehen Wölfe II: keine Daten
+- TVC ENGER: keine Daten
 - JSG HANDBALL LÖMO: keine Daten
 - JSG HANDBALL LÖMO III: keine Daten
 - JSG Else-Wiehen Wölfe: keine Daten
+- JSG HANDBALL LÖMO II: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck II: keine Daten
 - TSG ALTENHAGEN-HEEPEN: keine Daten
 - HTSF SENNE: keine Daten
 - TSV Oerlinghausen v. 1863 e.V.: keine Daten
 - VFL HERFORD: keine Daten
-- HSG EGB BIELEFELD: keine Daten
 - JSG Bielefeld 07: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck IV: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck III: keine Daten
+- HSG EGB BIELEFELD: keine Daten
 - TG HERFORD: keine Daten
 - TuS Leopoldhöhe Minis: keine Daten
 - JSG Bielefeld 07 II: keine Daten

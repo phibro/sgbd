@@ -1,5 +1,5 @@
 # EQ (Team-ID 87805)
-Quelle: handball.net, abgerufen am 30.11.2026 17:07
+Quelle: handball.net, abgerufen am 06.12.2026 20:01
 Hinweis: Zeiten sind Ortszeit. 'Heim' bedeutet: das Team steht in der Ansetzung vorne.
 
 Liga/Runde: BIHF E-Querfeld (Phase 13753)
@@ -191,33 +191,33 @@ Alle 149 Spiele aller Mannschaften, nach Termin sortiert.
 
 | Nr | Name | Spiele | Tore | davon 7m | 7m-Versuche | Verwarnungen | 2-Min | Disqualifikationen |
 |---|---|---|---|---|---|---|---|---|
-| 11 | Kenoah Siekmann | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 6 | Theo Heibrock | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 9 | Finn Heidenreich | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 8 | Bennet Grundorf | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 7 | Milla Bartz | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 10 | Henn Jarle Langer | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | Katja Schweitzer | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
+| - | Finn Eimertenbrink | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 | Anton Diekmann | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 8 | Enno Kurzbach | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 3 | Justus Friedrich Borgstädt | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 12 | Theo Schleper | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 11 | Pauline Menke | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | Katja Schweitzer | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - | Finn Eimertenbrink | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 4 | Anton Diekmann | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 8 | Bennet Grundorf | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 7 | Milla Bartz | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10 | Henn Jarle Langer | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 | Kenoah Siekmann | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | Theo Heibrock | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 9 | Finn Heidenreich | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Beste Torschützen der anderen Mannschaften der Liga
 
-- TSG ALTENHAGEN-HEEPEN II: keine Daten
-- JSG HANDBALL LÖMO II: keine Daten
-- JSG Bielefeld 07: keine Daten
 - JSG Bielefeld 07 II: keine Daten
+- TuS 97 Bielefeld/Jöllenbeck: keine Daten
+- TSG ALTENHAGEN-HEEPEN II: keine Daten
+- JSG LENZINGHAUSEN-SPENGE II: keine Daten
+- TSV OERLINGHAUSEN: keine Daten
+- VFL HERFORD II: keine Daten
+- JSG Bielefeld 07: keine Daten
 - DJK BLAU-WEISS BIELEFELD: keine Daten
 - TuS 97 Bielefeld/Jöllenbeck II: keine Daten
 - HSG QUELLE/UMMELN: keine Daten
 - TVC ENGER: keine Daten
-- TuS 97 Bielefeld/Jöllenbeck: keine Daten
-- JSG LENZINGHAUSEN-SPENGE II: keine Daten
-- TSV OERLINGHAUSEN: keine Daten
-- VFL HERFORD II: keine Daten
-- HTSF SENNE: keine Daten
+- JSG HANDBALL LÖMO II: keine Daten
 - HSG EGB BIELEFELD: keine Daten
+- HTSF SENNE: keine Daten
